@@ -14,7 +14,6 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from .contracts import write_json
 from .secure_archive import read_encrypted_zip, write_encrypted_zip
 
-
 MEMORY_TITLES = [
     "Archivage intelligent des mémoires universitaires",
     "Reconnaissance automatique des pages de garde",
