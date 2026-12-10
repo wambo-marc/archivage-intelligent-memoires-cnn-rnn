@@ -7,14 +7,14 @@
   "validation_documents": 30,
   "image_classifier": {
     "best_validation_accuracy": 1.0,
-    "best_train_loss": 0.00418002415182335
+    "best_train_loss": 0.004179846249254686
   },
   "text_gru": {
     "best_validation_accuracy": 1.0,
     "best_train_loss": 0.19442556628159113
   },
   "zone_regressor": {
-    "best_validation_smooth_l1": 6.107513906064686e-05,
+    "best_validation_smooth_l1": 6.059429395700926e-05,
     "trained": 1.0
   }
 }
