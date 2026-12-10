@@ -273,9 +273,10 @@ def build_report(root: Path, output: Path) -> int:
             make_table(training_rows, [47 * mm, 78 * mm, 43 * mm]),
             Spacer(1, 3 * mm),
             p(
-                f"Entraînement : {training['epochs']} époques, {training['train_documents']} pages "
-                f"train et {training['validation_documents']} validation, graine "
-                f"{training['seed']}, CPU. Le split test principal n'a pas été utilisé.",
+                f"Entraînement : classifieurs sur {training['epochs']} époques et régression "
+                f"sur {training['zone_epochs']} époques; {training['train_documents']} pages train "
+                f"et {training['validation_documents']} validation, graine {training['seed']}, CPU. "
+                "Le split test principal n'a pas été utilisé.",
                 small,
             ),
             p("5. Mesures sur les 100 couvertures indépendantes", heading),
