@@ -15,6 +15,21 @@ Une entrée par journée. Consigner les décisions, les commandes exécutées, l
 - Décision / responsable / échéance :
 - Prochain jalon :
 
+## 8 décembre 2026 — J1 (bilan rétrospectif, consigné le 10 décembre)
+
+- Équipe : Groupe 12 — Traitement d’images — participant unique.
+- État vérifié le 10 décembre : le dépôt public existe et identifie le groupe et le participant unique; la date de création du dépôt n’est pas établie ici.
+- Accès aux archives : le journal et le dépôt ne fournissent pas de preuve d’une demande d’accès signée et envoyée. Ne pas prétendre qu’elle l’a été. Aucun scan réel n’a été utilisé; le projet s’appuie sur des données synthétiques. Si une demande a été envoyée séparément, en consigner la date et la preuve.
+- Données : le jeu synthétique a été constitué et publié plus tard dans le sprint; aucune preuve disponible ne permet de dater son lancement au 8 décembre.
+
+## 9 décembre 2026 — J2 (bilan rétrospectif, consigné le 10 décembre)
+
+- Contrats et schémas JSON : ils sont présents dans le dépôt public, mais les preuves consultées ne permettent pas d’affirmer qu’ils étaient gelés le 9 décembre.
+- Jeu scellé : le test principal de 30 pages et son empreinte SHA-256 sont documentés dans le dépôt au 10 décembre. La date de constitution au 9 décembre n’est pas confirmée par les éléments consultés.
+- Écart de calendrier : le dépôt, les données synthétiques et le test scellé sont vérifiables maintenant, mais les étapes J1–J2 ne sont pas antidatées. Le recours aux données synthétiques est consigné; aucun refus d’accès aux archives n’est affirmé faute de preuve.
+
+
+
 ## 10 décembre 2026 — J3
 
 - Équipe : Groupe 12 — Traitement d’images — participant unique.
