@@ -91,3 +91,17 @@ def test_synthetic_split_is_15_percent_stratified_by_year() -> None:
     assert sum(splits[doc_id] == "test" for doc_id in other_ids) == 8
     for year in set(years.values()):
         assert any(splits[doc_id] == "test" for doc_id in memory_ids if years[doc_id] == year)
+
+
+def test_title_lines_are_joined_and_year_falls_back_to_page_ocr() -> None:
+    result = extract_fields(
+        {
+            "titre": "Indexation automatique des archives\\npédagogiques — étude 001",
+            "auteurs": "Présenté par\\nNora Bah",
+            "encadrants": "Encadré par\\nDr. Salma Sow",
+            "annee": "",
+        },
+        page_text="UNIVERSITÉ DOCUMENT SYNTHÉTIQUE\\n2026",
+    )
+    assert result["titre"] == "Indexation automatique des archives pédagogiques — étude 001"
+    assert result["annee"] == 2026
