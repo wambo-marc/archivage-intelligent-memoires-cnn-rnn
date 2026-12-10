@@ -9,7 +9,6 @@ from cryptography.exceptions import InvalidTag
 
 from archivage.secure_archive import decrypt_payload, encrypt_payload, make_zip, read_encrypted_zip
 
-
 PASSWORD = secrets.token_urlsafe(24)
 
 
