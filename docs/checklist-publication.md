@@ -13,8 +13,8 @@ Projet du **Groupe 12 — Traitement d’images — participant unique**. Dépô
 - [x] Ruff et 25 tests pytest réussis dans le workflow hébergé.
 - [x] Rapport PDF généré et vérifié à 2 pages, sous la limite de 5; pages rendues en PNG dans l’artefact du workflow.
 - [x] Résultats v0.1 distingués du test principal encore scellé.
-- [ ] Relecture visuelle des pages PNG du PDF avant le tag de publication.
-- [ ] Créer la release et le tag public `v0.1` sur le commit de publication vérifié.
+- [x] Relecture visuelle des deux pages du PDF confirmée; texte lisible et tableaux sans chevauchement.
+- [x] Release publique et tag `v0.1` créés sur le commit vérifié; [ouvrir la release](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/releases/tag/v0.1).
 
 ## À terminer pour v1.0
 
