@@ -31,17 +31,22 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
-def command_version(command: list[str]) -> str:
+def command_output(command: list[str]) -> str:
     executable = shutil.which(command[0])
     if executable is None:
-        return "unavailable"
+        return ""
     result = subprocess.run(
         [executable, *command[1:]],
         capture_output=True,
         check=False,
         text=True,
     )
-    return result.stdout.splitlines()[0] if result.stdout else "unavailable"
+    return result.stdout if result.returncode == 0 else ""
+
+
+def command_version(command: list[str]) -> str:
+    output = command_output(command)
+    return output.splitlines()[0] if output else "unavailable"
 
 
 def main() -> None:
@@ -64,6 +69,11 @@ def main() -> None:
     }
     if split_counts != {"train": 140, "validation": 30, "test": 0}:
         raise ValueError(f"Unexpected public manifest split counts: {split_counts}")
+
+    language_lines = command_output(["tesseract", "--list-langs"]).splitlines()
+    languages = language_lines[1:] if len(language_lines) > 1 else []
+    if not {"eng", "fra"}.issubset(languages):
+        raise RuntimeError(f"Tesseract must provide eng and fra; found {languages}")
 
     started = time.monotonic()
     training_metrics = train_all(
