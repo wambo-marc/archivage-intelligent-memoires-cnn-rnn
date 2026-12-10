@@ -1,0 +1,15 @@
+{
+  "source_type": "synthetic",
+  "generated_date": "2026-12-10",
+  "renderer": "builtin JavaScript bitmap font",
+  "image_format": "PNG",
+  "pages": 100,
+  "memory_covers": 100,
+  "training_or_validation_use": 0,
+  "archive_sha256": "834d8869df84350deb9e24ad9df60a79312284ed05a6b8b328918ba57cabcf55",
+  "interannotator_agreement": "not_applicable: generated synthetic ground truth",
+  "titles_unique": true,
+  "author_names_unique": true,
+  "supervisor_names_unique": true,
+  "vocabulary_pool_distinct_from_training": true
+}
