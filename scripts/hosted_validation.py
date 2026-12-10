@@ -12,7 +12,7 @@ import shutil
 import subprocess
 import tempfile
 import time
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -95,7 +95,7 @@ def main() -> None:
             raise ValueError(f"Expected 100 evaluated pages, got {metrics.get('documents')}")
 
         metadata: dict[str, Any] = {
-            "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+            "generated_at_utc": datetime.now(UTC).isoformat(),
             "repository": os.environ.get("GITHUB_REPOSITORY"),
             "source_commit": os.environ.get("GITHUB_SHA"),
             "workflow_run_url": (
