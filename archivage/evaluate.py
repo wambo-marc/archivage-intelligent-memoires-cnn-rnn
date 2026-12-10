@@ -126,7 +126,7 @@ def evaluate(
     for doc_id, annotation in annotations_by_id.items():
         gt_by_label = {row["label"]: row["bbox"] for row in annotation.get("boxes", [])}
         pred_boxes = predictions_by_id.get(doc_id, {}).get("boxes", [])
-        for label in box_scores:
+        for label, scores in box_scores.items():
             if label in gt_by_label:
                 box_positives[label] += 1
             label_predictions = sorted(
@@ -140,7 +140,7 @@ def evaluate(
                 correct = int(overlaps and not matched_gt)
                 if correct:
                     matched_gt = True
-                box_scores[label].append((float(pred.get("score", 0.0)), correct))
+                scores.append((float(pred.get("score", 0.0)), correct))
                 if label in gt_by_label and not correct:
                     error_rows.append({
                         "doc_id": doc_id,
@@ -159,8 +159,8 @@ def evaluate(
                 })
 
     per_class_ap = {
-        label: _average_precision(box_scores[label], box_positives[label])
-        for label in box_scores
+        label: _average_precision(scores, box_positives[label])
+        for label, scores in box_scores.items()
         if box_positives[label]
     }
     recall = tp / (tp + fn) if tp + fn else 0.0
