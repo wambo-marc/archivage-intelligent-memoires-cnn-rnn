@@ -1,6 +1,15 @@
 name: Hosted sprint validation
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/hosted-evaluation.yml"
+      - "archivage/**"
+      - "data/synthetic/**"
+      - "requirements.txt"
+      - "scripts/hosted_validation.py"
+      - "scripts/build_report.py"
   workflow_dispatch:
     inputs:
       epochs:
@@ -42,7 +51,8 @@ jobs:
       - name: Train models and evaluate an independent 100-page set
         env:
           EPOCHS: ${{ github.event.inputs.epochs || '5' }}
-        run: python -m scripts.hosted_validation --epochs "$EPOCHS"
+          ZONE_EPOCHS: ${{ github.event.inputs.zone_epochs || '100' }}
+        run: python -m scripts.hosted_validation --epochs "$EPOCHS" --zone-epochs "$ZONE_EPOCHS"
       - name: Build and validate the sprint report
         run: python scripts/build_report.py
       - name: Render PDF pages for visual review
