@@ -2,6 +2,8 @@
 
 Base commune du projet de classe (sprint du 8 au 20 décembre 2026). Le système ingère un dossier de documents, distingue les mémoires des documents bruit, localise les quatre zones de la page de garde, extrait leur texte et produit un catalogue CSV.
 
+**Groupe 12 — Traitement d’images — participant unique.**
+
 ## Objectifs de livraison
 
 - Un point d’entrée reproductible qui produit `catalogue.csv`.
