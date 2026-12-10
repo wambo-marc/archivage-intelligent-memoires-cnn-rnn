@@ -7,7 +7,6 @@ from archivage.contracts import write_json
 from archivage.seal import seal_test_set
 from archivage.secure_archive import read_encrypted_zip
 
-
 PASSWORD = secrets.token_urlsafe(24)
 
 
