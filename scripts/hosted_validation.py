@@ -47,7 +47,8 @@ def command_version(command: list[str]) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--epochs", type=int, default=5)
-    parser.add_argument("--seed", type=int, default=20261210)
+    parser.add_argument("--zone-epochs", type=int, default=100)
+    parser.add_argument("--seed", type=int, default=20261211)
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parents[1]
@@ -69,6 +70,7 @@ def main() -> None:
         data_root,
         model_dir,
         epochs=args.epochs,
+        zone_epochs=args.zone_epochs,
         batch_size=16,
         pretrained=True,
         seed=20261209,
@@ -110,13 +112,14 @@ def main() -> None:
                 "device": "cpu",
                 "torch_threads": torch.get_num_threads(),
                 "tesseract": command_version(["tesseract", "--version"]),
-                "tesseract_languages": command_version(["tesseract", "--list-langs"]),
+                "tesseract_languages": languages,
             },
             "training": {
                 **training_metrics,
                 "training_seconds": training_seconds,
                 "pretrained_mobilenet": True,
                 "epochs_requested": args.epochs,
+                "zone_epochs": args.zone_epochs,
                 "batch_size": 16,
                 "seed": 20261209,
                 "training_source_pages": split_counts["train"],
