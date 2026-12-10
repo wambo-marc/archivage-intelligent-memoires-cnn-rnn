@@ -274,7 +274,7 @@ def process_folder(
                 errors.append({"path": str(path), "error": f"ocr_zone:{box['label']}: {exc}"})
                 zone_text[box["label"]] = ""
 
-        fields = extract_fields(zone_text) if predicted_type == "memoire" else {
+        fields = extract_fields(zone_text, page_text=page_text) if predicted_type == "memoire" else {
             "titre": "",
             "auteurs": [],
             "encadrants": [],
