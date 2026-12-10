@@ -1,0 +1,19 @@
+{
+  "seed": 20261209,
+  "device": "cpu",
+  "epochs": 5,
+  "train_documents": 140,
+  "validation_documents": 30,
+  "image_classifier": {
+    "best_validation_accuracy": 1.0,
+    "best_train_loss": 0.004179846249254686
+  },
+  "text_gru": {
+    "best_validation_accuracy": 1.0,
+    "best_train_loss": 0.19442556628159113
+  },
+  "zone_regressor": {
+    "best_validation_smooth_l1": 0.04106155021683029,
+    "trained": 1.0
+  }
+}

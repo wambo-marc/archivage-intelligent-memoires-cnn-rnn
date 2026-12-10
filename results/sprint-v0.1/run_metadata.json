@@ -1,0 +1,91 @@
+{
+  "generated_at_utc": "2026-12-10T10:23:10.279900+00:00",
+  "repository": "wambo-marc/archivage-intelligent-memoires-cnn-rnn",
+  "source_commit": "01ca5cfe52cb61488076b4a284ea3267616a17e8",
+  "workflow_run_url": "https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/actions/runs/48523769377",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "torch": "2.15.0+cu132",
+    "device": "cpu",
+    "torch_threads": 2,
+    "tesseract": "tesseract 5.5.0",
+    "tesseract_languages": "List of available languages in \"/usr/share/tesseract-ocr/5/tessdata/\" (3):"
+  },
+  "training": {
+    "seed": 20261209,
+    "device": "cpu",
+    "epochs": 5,
+    "train_documents": 140,
+    "validation_documents": 30,
+    "image_classifier": {
+      "best_validation_accuracy": 1.0,
+      "best_train_loss": 0.004179846249254686
+    },
+    "text_gru": {
+      "best_validation_accuracy": 1.0,
+      "best_train_loss": 0.19442556628159113
+    },
+    "zone_regressor": {
+      "best_validation_smooth_l1": 0.04106155021683029,
+      "trained": 1.0
+    },
+    "training_seconds": 26.9,
+    "pretrained_mobilenet": true,
+    "epochs_requested": 5,
+    "batch_size": 16,
+    "training_source_pages": 140,
+    "validation_source_pages": 30,
+    "sealed_main_test_used": false
+  },
+  "field_evaluation": {
+    "source_type": "synthetic",
+    "pages": 100,
+    "seed": 20261210,
+    "training_or_validation_use": 0,
+    "archive_sha256": "784f8f9355b667dd6fd8e9aaceb5be97f5ff8091d7fd60aa72d39ce226050882",
+    "archive_password_stored": false,
+    "metrics": {
+      "documents": 100,
+      "classification": {
+        "memory_recall": 1.0,
+        "memory_precision": 1.0,
+        "true_positive": 100,
+        "false_positive": 0,
+        "false_negative": 0
+      },
+      "field_exact_rate": 0.0,
+      "field_exact_count": 0,
+      "field_count": 400,
+      "field_page_exact_rate": 0.0,
+      "field_pages_exact": 0,
+      "field_pages_evaluated": 100,
+      "field_documents": 100,
+      "box_ap50_by_class": {
+        "titre": 0.0,
+        "auteurs": 0.0,
+        "encadrants": 0.0,
+        "annee": 0.0
+      },
+      "map50": 0.0,
+      "localization_modes": {
+        "yolo": 0,
+        "regression": 100,
+        "fixed": 0,
+        "not_applicable": 0
+      },
+      "errors_audited": 30,
+      "pipeline_counts": {
+        "images": 100,
+        "processed": 100,
+        "errors": 0,
+        "memoires": 100
+      }
+    }
+  },
+  "model_sha256": {
+    "image_classifier.pt": "3a16607670dd76267528c69b3e3db90a317a4d3dae9dd82b561a20f906afdf37",
+    "text_gru.pt": "fd1e8ad5a1f17539ead3c1e96b33d047213fbbb98f7bd9f7af5cb08bc2b63549",
+    "zone_regressor.pt": "139faf5e47cd2cd4f9282434b95d6b98c36eafe674393b648fc44d9d3f75ebd0"
+  }
+}

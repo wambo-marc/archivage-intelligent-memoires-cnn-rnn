@@ -1,0 +1,37 @@
+{
+  "documents": 100,
+  "classification": {
+    "memory_recall": 1.0,
+    "memory_precision": 1.0,
+    "true_positive": 100,
+    "false_positive": 0,
+    "false_negative": 0
+  },
+  "field_exact_rate": 0.0,
+  "field_exact_count": 0,
+  "field_count": 400,
+  "field_page_exact_rate": 0.0,
+  "field_pages_exact": 0,
+  "field_pages_evaluated": 100,
+  "field_documents": 100,
+  "box_ap50_by_class": {
+    "titre": 0.0,
+    "auteurs": 0.0,
+    "encadrants": 0.0,
+    "annee": 0.0
+  },
+  "map50": 0.0,
+  "localization_modes": {
+    "yolo": 0,
+    "regression": 100,
+    "fixed": 0,
+    "not_applicable": 0
+  },
+  "errors_audited": 30,
+  "pipeline_counts": {
+    "images": 100,
+    "processed": 100,
+    "errors": 0,
+    "memoires": 100
+  }
+}
