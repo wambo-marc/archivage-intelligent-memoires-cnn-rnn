@@ -82,7 +82,7 @@ Si aucun poids entraîné n’existe, le pipeline indique dans ses logs qu’il 
 Commandes :
 
 - Générer : python -m archivage generate-synthetic --root data/synthetic --count 200 --memory-count 150
-- Entraîner : python -m archivage train --data data/synthetic --models models --epochs 5
+- Entraîner : python -m archivage train --data data/synthetic --models models --epochs 5 --zone-epochs 100
 - Inférer : python -m archivage run --input data/synthetic/images --output outputs/run --models models --source-type synthetic
 - Évaluer : python -m archivage evaluate --archive data/synthetic/sealed/test_set.aes.zip --output outputs/evaluation --models models
 - Mesurer les champs sur 100 pages : python -m archivage evaluate --archive data/field_eval/sealed/field_eval_100.aes.zip --output outputs/evaluation-fields --models models
