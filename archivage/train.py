@@ -171,11 +171,14 @@ def train_all(
     model_dir: str | Path,
     *,
     epochs: int = 5,
+    zone_epochs: int = 100,
     batch_size: int = 16,
     pretrained: bool = True,
     seed: int = 20261209,
     device_name: str | None = None,
 ) -> dict[str, Any]:
+    if epochs < 1 or zone_epochs < 1:
+        raise ValueError("epochs and zone_epochs must be positive")
     random.seed(seed)
     torch.manual_seed(seed)
     root = Path(dataset_root)
@@ -295,7 +298,7 @@ def train_all(
             shuffle=False,
             num_workers=0,
         )
-        for epoch in range(epochs):
+        for epoch in range(zone_epochs):
             zone_model.train()
             for images, targets in train_boxes:
                 prediction = zone_model(images.to(device))
@@ -323,6 +326,7 @@ def train_all(
         "seed": seed,
         "device": str(device),
         "epochs": epochs,
+        "zone_epochs": zone_epochs,
         "train_documents": len(train_rows),
         "validation_documents": len(val_rows),
         "image_classifier": image_metrics,
@@ -338,6 +342,7 @@ def main() -> None:
     parser.add_argument("--data", default="data/synthetic")
     parser.add_argument("--models", default="models")
     parser.add_argument("--epochs", type=int, default=5)
+    parser.add_argument("--zone-epochs", type=int, default=100)
     parser.add_argument("--batch-size", type=int, default=16)
     parser.add_argument("--seed", type=int, default=20261209)
     parser.add_argument("--device", default=None)
@@ -347,6 +352,7 @@ def main() -> None:
         args.data,
         args.models,
         epochs=args.epochs,
+        zone_epochs=args.zone_epochs,
         batch_size=args.batch_size,
         pretrained=not args.no_pretrained,
         seed=args.seed,
