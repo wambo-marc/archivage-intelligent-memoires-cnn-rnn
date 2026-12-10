@@ -86,7 +86,7 @@ class InferenceModels:
                 from ultralytics import YOLO
 
                 self.yolo = YOLO(str(yolo_path))
-            except Exception as exc:  # Keep the documented fallback available.
+            except (ImportError, OSError, RuntimeError, TypeError, ValueError) as exc:  # Keep the documented fallback available.
                 LOGGER.warning("Cannot load YOLO weights; using the box fallback: %s", exc)
 
 
@@ -146,7 +146,7 @@ def _boxes_for_image(
                         best_by_label[label] = candidate
             if best_by_label:
                 return [best_by_label[label] for label in LABELS if label in best_by_label], "yolo"
-        except Exception as exc:
+        except (IndexError, KeyError, OSError, RuntimeError, TypeError, ValueError) as exc:
             LOGGER.warning("YOLO inference failed; using the box fallback: %s", exc)
 
     if models.has_zone_regressor and models.zone_regressor is not None:
@@ -231,7 +231,7 @@ def process_folder(
         try:
             with Image.open(path) as opened:
                 image = opened.convert("RGB")
-        except Exception as exc:
+        except (OSError, Image.DecompressionBombError) as exc:
             errors.append({"path": str(path), "error": f"image_open: {exc}"})
             continue
 
