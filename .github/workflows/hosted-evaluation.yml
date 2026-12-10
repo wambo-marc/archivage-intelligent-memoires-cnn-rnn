@@ -1,0 +1,101 @@
+name: Hosted sprint validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/hosted-evaluation.yml"
+      - "archivage/**"
+      - "data/synthetic/**"
+      - "requirements.txt"
+      - "scripts/hosted_validation.py"
+      - "scripts/build_report.py"
+  workflow_dispatch:
+    inputs:
+      epochs:
+        description: Training epochs for both classifiers and the box regressor
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+
+jobs:
+  train-evaluate-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install OCR and PDF rendering tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y tesseract-ocr tesseract-ocr-fra tesseract-ocr-eng poppler-utils
+      - name: Install pinned Python dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Run quality gates
+        run: |
+          python -m ruff check archivage tests scripts
+          python -m pytest
+      - name: Train models and evaluate an independent 100-page set
+        env:
+          EPOCHS: ${{ github.event.inputs.epochs || '5' }}
+        run: python scripts/hosted_validation.py --epochs "$EPOCHS"
+      - name: Build and validate the sprint report
+        run: python scripts/build_report.py
+      - name: Render PDF pages for visual review
+        run: |
+          mkdir -p tmp/pdfs
+          pdftoppm -png -r 120 output/pdf/rapport-sprint-v0.1.pdf tmp/pdfs/rapport
+          python -c "from pathlib import Path; pages=list(Path('tmp/pdfs').glob('rapport-*.png')); assert pages, 'No PDF preview pages were rendered'; print(f'Rendered {len(pages)} PDF page(s)')"
+      - name: Add measured results to the job summary
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          metadata = json.loads(Path("results/sprint-v0.1/run_metadata.json").read_text(encoding="utf-8"))
+          metrics = metadata["field_evaluation"]["metrics"]
+          summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
+          summary.write_text(
+              "# Sprint v0.1 hosted evaluation\n\n"
+              f"- Source commit: {metadata['source_commit']}\n"
+              f"- Pages evaluated: {metrics['documents']}\n"
+              f"- Exact fields: {metrics['field_exact_count']}/{metrics['field_count']} "
+              f"({metrics['field_exact_rate']:.1%})\n"
+              f"- Pages with all four exact fields: {metrics['field_pages_exact']}/"
+              f"{metrics['field_pages_evaluated']} ({metrics['field_page_exact_rate']:.1%})\n"
+              f"- mAP@0.5: {metrics['map50']:.3f}\n"
+              f"- Localization modes: {metrics['localization_modes']}\n"
+              "- Main sealed test: not opened.\n",
+              encoding="utf-8",
+          )
+          PY
+      - name: Upload report, rendered pages, metrics, CSV and model artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: sprint-v0.1-measured-deliverables
+          if-no-files-found: error
+          path: |
+            models/*.pt
+            models/text_vocab.json
+            models/training_metrics.json
+            results/sprint-v0.1/**
+            output/pdf/rapport-sprint-v0.1.pdf
+            tmp/pdfs/rapport-*.png
+      - name: Commit measured deliverables and trained weights
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add models/*.pt models/text_vocab.json models/training_metrics.json results/sprint-v0.1/ output/pdf/rapport-sprint-v0.1.pdf
+          git diff --cached --quiet && { echo "No measured deliverables changed"; exit 1; }
+          git commit -m "results: add measured sprint v0.1 evaluation and report"
+          git push origin HEAD:main
