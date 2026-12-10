@@ -47,7 +47,7 @@ jobs:
       - name: Train models and evaluate an independent 100-page set
         env:
           EPOCHS: ${{ github.event.inputs.epochs || '5' }}
-        run: python scripts/hosted_validation.py --epochs "$EPOCHS"
+        run: python -m scripts.hosted_validation --epochs "$EPOCHS"
       - name: Build and validate the sprint report
         run: python scripts/build_report.py
       - name: Render PDF pages for visual review
