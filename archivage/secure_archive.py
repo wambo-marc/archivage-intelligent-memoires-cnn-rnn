@@ -7,10 +7,9 @@ import os
 import re
 import struct
 import zipfile
+from collections.abc import Mapping
 from io import BytesIO
-from pathlib import Path
-from pathlib import PurePosixPath
-from typing import Mapping
+from pathlib import Path, PurePosixPath
 
 from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
