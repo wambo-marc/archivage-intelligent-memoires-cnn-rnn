@@ -53,7 +53,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--zone-epochs", type=int, default=100)
-    parser.add_argument("--seed", type=int, default=20261211)
+    parser.add_argument("--seed", type=int, default=20261212)
     args = parser.parse_args()
 
     root = Path(__file__).resolve().parents[1]

@@ -68,6 +68,30 @@ def _font(size: int, style: str = "sans") -> ImageFont.ImageFont:
     return ImageFont.load_default()
 
 
+def _wrap_lines(
+    draw: ImageDraw.ImageDraw,
+    text: str,
+    font: ImageFont.ImageFont,
+    max_width: int,
+) -> str:
+    wrapped: list[str] = []
+    for paragraph in text.splitlines():
+        words = paragraph.split()
+        if not words:
+            wrapped.append("")
+            continue
+        current = words[0]
+        for word in words[1:]:
+            candidate = f"{current} {word}"
+            if draw.textlength(candidate, font=font) <= max_width:
+                current = candidate
+            else:
+                wrapped.append(current)
+                current = word
+        wrapped.append(current)
+    return "\n".join(wrapped)
+
+
 def _draw_centered(
     draw: ImageDraw.ImageDraw,
     text: str,
@@ -77,6 +101,7 @@ def _draw_centered(
     font: ImageFont.ImageFont,
     fill: tuple[int, int, int] = (25, 35, 55),
 ) -> None:
+    text = _wrap_lines(draw, text, font, round(width * 0.72))
     draw.multiline_text(
         (width // 2, y),
         text,

@@ -36,16 +36,13 @@ def _values_after_marker(text: str, marker: re.Pattern[str]) -> list[str]:
     return [value for value in values if value][:4]
 
 
-def extract_fields(zone_text: Mapping[str, str]) -> dict[str, object]:
+def extract_fields(zone_text: Mapping[str, str], *, page_text: str = "") -> dict[str, object]:
     title_lines = _clean_lines(zone_text.get("titre", ""))
     excluded = {"mémoire", "memoire", "projet", "présenté par", "presente par"}
-    title = next(
-        (
-            line
-            for line in title_lines
-            if line.casefold() not in excluded and not YEAR_RE.search(line)
-        ),
-        "",
+    title = " ".join(
+        line
+        for line in title_lines
+        if line.casefold() not in excluded and not YEAR_RE.search(line)
     )
 
     authors_text = zone_text.get("auteurs", "")
@@ -59,9 +56,9 @@ def extract_fields(zone_text: Mapping[str, str]) -> dict[str, object]:
         supervisors = _clean_lines(supervisors_text)[:4]
 
     year_text = zone_text.get("annee", "")
-    year_match = YEAR_RE.search(year_text) or YEAR_RE.search(
-        "\n".join(zone_text.values())
-    )
+    year_match = YEAR_RE.search(year_text)
+    if year_match is None:
+        year_match = YEAR_RE.search("\n".join((*zone_text.values(), page_text)))
     year = int(year_match.group()) if year_match else None
 
     found = sum(bool(value) for value in (title, authors, supervisors, year))

@@ -6,11 +6,11 @@ from collections import Counter
 from io import BytesIO
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from archivage.contracts import validate_annotations, validate_documents
 from archivage.secure_archive import read_encrypted_zip
-from archivage.synthetic import generate_field_evaluation
+from archivage.synthetic import _font, _wrap_lines, generate_field_evaluation
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "synthetic"
@@ -91,3 +91,15 @@ def test_field_evaluation_generator_seals_unique_records(tmp_path: Path) -> None
                 assert image.size == (1000, 1414)
             assert annotations_by_id[document["doc_id"]]["fields"]["titre"]
     assert not (root / "images").exists()
+
+
+def test_long_synthetic_title_wraps_inside_the_localization_zone() -> None:
+    image = Image.new("RGB", (1000, 1414), "white")
+    draw = ImageDraw.Draw(image)
+    font = _font(32)
+    title = "Extraction de données sur les pages universitaires — étude 001"
+    lines = _wrap_lines(draw, title, font, 720).splitlines()
+
+    assert len(lines) > 1
+    assert " ".join(lines) == title
+    assert all(draw.textlength(line, font=font) <= 720 for line in lines)
