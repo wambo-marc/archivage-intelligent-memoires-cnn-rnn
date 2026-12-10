@@ -31,6 +31,7 @@ def build_parser() -> argparse.ArgumentParser:
     train.add_argument("--data", default="data/synthetic")
     train.add_argument("--models", default="models")
     train.add_argument("--epochs", type=int, default=5)
+    train.add_argument("--zone-epochs", type=int, default=100)
     train.add_argument("--batch-size", type=int, default=16)
     train.add_argument("--seed", type=int, default=20261209)
     train.add_argument("--device", default=None)
@@ -88,6 +89,7 @@ def main() -> None:
             args.data,
             args.models,
             epochs=args.epochs,
+            zone_epochs=args.zone_epochs,
             batch_size=args.batch_size,
             pretrained=not args.no_pretrained,
             seed=args.seed,
