@@ -89,7 +89,7 @@ def _wrap_lines(
                 wrapped.append(current)
                 current = word
         wrapped.append(current)
-    return "\\n".join(wrapped)
+    return "\n".join(wrapped)
 
 
 def _draw_centered(
