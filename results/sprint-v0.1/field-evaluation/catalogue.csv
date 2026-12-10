@@ -1,101 +1,101 @@
 ﻿doc_id,type_predit,titre,auteurs,encadrants,annee,confiance,source_type
-EVAL_M_0001,memoire,,[],[],,0.0,synthetic
-EVAL_M_0002,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0003,memoire,,[],[],,0.0,synthetic
-EVAL_M_0004,memoire,,[],[],,0.0,synthetic
-EVAL_M_0005,memoire,,[],[],,0.0,synthetic
-EVAL_M_0006,memoire,,[],[],,0.0,synthetic
-EVAL_M_0007,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0008,memoire,,[],[],,0.0,synthetic
-EVAL_M_0009,memoire,,[],[],,0.0,synthetic
-EVAL_M_0010,memoire,,[],[],,0.0,synthetic
-EVAL_M_0011,memoire,,[],[],,0.0,synthetic
-EVAL_M_0012,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0013,memoire,,[],[],,0.0,synthetic
-EVAL_M_0014,memoire,,[],[],,0.0,synthetic
-EVAL_M_0015,memoire,,[],[],,0.0,synthetic
-EVAL_M_0016,memoire,,[],[],,0.0,synthetic
-EVAL_M_0017,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0018,memoire,,[],[],,0.0,synthetic
-EVAL_M_0019,memoire,,[],[],,0.0,synthetic
-EVAL_M_0020,memoire,,[],[],,0.0,synthetic
-EVAL_M_0021,memoire,,[],[],,0.0,synthetic
-EVAL_M_0022,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0023,memoire,,[],[],,0.0,synthetic
-EVAL_M_0024,memoire,,[],[],,0.0,synthetic
-EVAL_M_0025,memoire,,[],[],,0.0,synthetic
-EVAL_M_0026,memoire,,[],[],,0.0,synthetic
-EVAL_M_0027,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0028,memoire,,[],[],,0.0,synthetic
-EVAL_M_0029,memoire,,[],[],,0.0,synthetic
-EVAL_M_0030,memoire,,[],[],,0.0,synthetic
-EVAL_M_0031,memoire,,[],[],,0.0,synthetic
-EVAL_M_0032,memoire,,[],"[""=a}""]",,0.25,synthetic
-EVAL_M_0033,memoire,,[],[],,0.0,synthetic
-EVAL_M_0034,memoire,,[],[],,0.0,synthetic
-EVAL_M_0035,memoire,,[],[],,0.0,synthetic
-EVAL_M_0036,memoire,,[],[],,0.0,synthetic
-EVAL_M_0037,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0038,memoire,,[],[],,0.0,synthetic
-EVAL_M_0039,memoire,,[],[],,0.0,synthetic
-EVAL_M_0040,memoire,,[],[],,0.0,synthetic
-EVAL_M_0041,memoire,,[],[],,0.0,synthetic
-EVAL_M_0042,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0043,memoire,,[],[],,0.0,synthetic
-EVAL_M_0044,memoire,,[],[],,0.0,synthetic
-EVAL_M_0045,memoire,,[],[],,0.0,synthetic
-EVAL_M_0046,memoire,,[],[],,0.0,synthetic
-EVAL_M_0047,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0048,memoire,,[],[],,0.0,synthetic
-EVAL_M_0049,memoire,,[],[],,0.0,synthetic
-EVAL_M_0050,memoire,,[],[],,0.0,synthetic
-EVAL_M_0051,memoire,,[],[],,0.0,synthetic
-EVAL_M_0052,memoire,,[],"[""=a}""]",,0.25,synthetic
-EVAL_M_0053,memoire,,[],[],,0.0,synthetic
-EVAL_M_0054,memoire,,[],[],,0.0,synthetic
-EVAL_M_0055,memoire,,[],[],,0.0,synthetic
-EVAL_M_0056,memoire,,[],[],,0.0,synthetic
-EVAL_M_0057,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0058,memoire,,[],[],,0.0,synthetic
-EVAL_M_0059,memoire,,[],[],,0.0,synthetic
-EVAL_M_0060,memoire,,[],[],,0.0,synthetic
-EVAL_M_0061,memoire,,[],[],,0.0,synthetic
-EVAL_M_0062,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0063,memoire,,[],[],,0.0,synthetic
-EVAL_M_0064,memoire,,[],[],,0.0,synthetic
-EVAL_M_0065,memoire,,[],[],,0.0,synthetic
-EVAL_M_0066,memoire,,[],[],,0.0,synthetic
-EVAL_M_0067,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0068,memoire,,[],[],,0.0,synthetic
-EVAL_M_0069,memoire,,[],[],,0.0,synthetic
-EVAL_M_0070,memoire,,[],[],,0.0,synthetic
-EVAL_M_0071,memoire,,[],[],,0.0,synthetic
-EVAL_M_0072,memoire,,[],"[""2 M]""]",,0.25,synthetic
-EVAL_M_0073,memoire,,[],[],,0.0,synthetic
-EVAL_M_0074,memoire,,[],[],,0.0,synthetic
-EVAL_M_0075,memoire,,[],[],,0.0,synthetic
-EVAL_M_0076,memoire,,[],[],,0.0,synthetic
-EVAL_M_0077,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0078,memoire,,[],[],,0.0,synthetic
-EVAL_M_0079,memoire,,[],[],,0.0,synthetic
-EVAL_M_0080,memoire,,[],[],,0.0,synthetic
-EVAL_M_0081,memoire,,[],[],,0.0,synthetic
-EVAL_M_0082,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0083,memoire,,[],[],,0.0,synthetic
-EVAL_M_0084,memoire,,[],[],,0.0,synthetic
-EVAL_M_0085,memoire,,[],[],,0.0,synthetic
-EVAL_M_0086,memoire,,[],[],,0.0,synthetic
-EVAL_M_0087,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0088,memoire,,[],[],,0.0,synthetic
-EVAL_M_0089,memoire,,[],[],,0.0,synthetic
-EVAL_M_0090,memoire,,[],[],,0.0,synthetic
-EVAL_M_0091,memoire,,[],[],,0.0,synthetic
-EVAL_M_0092,memoire,,[],"[""218)""]",,0.25,synthetic
-EVAL_M_0093,memoire,,[],[],,0.0,synthetic
-EVAL_M_0094,memoire,,[],[],,0.0,synthetic
-EVAL_M_0095,memoire,,[],[],,0.0,synthetic
-EVAL_M_0096,memoire,,[],[],,0.0,synthetic
-EVAL_M_0097,memoire,,[],"[""el""]",,0.25,synthetic
-EVAL_M_0098,memoire,,[],[],,0.0,synthetic
-EVAL_M_0099,memoire,,[],[],,0.0,synthetic
-EVAL_M_0100,memoire,,[],[],,0.0,synthetic
+EVAL_M_0001,memoire,on de données sur les pages universitaires — é1,"[""Salma Diallo (nom fictif)""]","[""Dr. Salma Diallo""]",2023,1.0,synthetic
+EVAL_M_0002,memoire,sance de formulaires par réseaux récurrents — €,"[""Yanis Diallo (nom fictif)""]","[""Dr. Salma Mendy""]",,0.75,synthetic
+EVAL_M_0003,memoire,yn automatique des archives pédagogiques — é,"[""Inès Diallo (nom fictif)""]","[""Dr. Salma Traoré""]",2026,1.0,synthetic
+EVAL_M_0004,memoire,Ss métadonnées de bibliothèques numériques,"[""Moussa Diallo (nom fictif)""]","[""Dr. Salma Camara""]",2026,1.0,synthetic
+EVAL_M_0005,memoire,e de la qualité des scans patrimoniaux — étude,"[""Clara Diallo (nom fictif)""]","[""Dr. Salma Sow""]",2024,1.0,synthetic
+EVAL_M_0006,memoire,MEÉMIUIRE DE FIN D ELULES,"[""Farid Diallo (nom fictif)""]","[""Dr. Salma Barry""]",2024,1.0,synthetic
+EVAL_M_0007,memoire,sance de formulaires par réseaux récurrents —,"[""Nora Diallo (nom fictif)""]","[""Dr. Salma Diarra""]",2023,1.0,synthetic
+EVAL_M_0008,memoire,on d’un moteur de recherche documentaire —,"[""Adam Diallo (nom fictif)""]","[""Dr. Salma Koné""]",,0.75,synthetic
+EVAL_M_0009,memoire,on d’un moteur de recherche documentaire — é,"[""Aya Diallo (nom fictif)""]","[""Dr. Salma Sarr""]",2024,1.0,synthetic
+EVAL_M_0010,memoire,on de données sur les pages universitaires — ét,"[""Sami Diallo (nom fictif)""]","[""Dr. Salma Bah""]",2024,1.0,synthetic
+EVAL_M_0011,memoire,on d’un moteur de recherche documentaire — «,"[""Salma Mendy (nom fictif)""]","[""Dr. Yanis Diallo""]",2023,1.0,synthetic
+EVAL_M_0012,memoire,sage visuel pour la gestion des documents — é,"[""Yanis Mendy (nom fictif)""]","[""Dr. Yanis Mendy""]",2025,1.0,synthetic
+EVAL_M_0013,memoire,sance de formulaires par réseaux récurrents —,"[""Inès Mendy (nom fictif)""]","[""Dr. Yanis Traoré""]",2025,1.0,synthetic
+EVAL_M_0014,memoire,n de données sur les pages universitaires — é,"[""Moussa Mendy (nom fictif)""]","[""Dr. Yanis Camara""]",2026,1.0,synthetic
+EVAL_M_0015,memoire,sage visuel pour la gestion des documents — €,"[""Clara Mendy (nom fictif)""]","[""Dr. Yanis Sow""]",2026,1.0,synthetic
+EVAL_M_0016,memoire,ance de formulaires par réseaux récurrents —,"[""Farid Mendy (nom fictif)""]","[""Dr. Yanis Barry""]",2024,1.0,synthetic
+EVAL_M_0017,memoire,n automatique des archives pédagogiques — é,"[""Nora Mendy (nom fictif)""]","[""Dr. Yanis Diarra""]",2025,1.0,synthetic
+EVAL_M_0018,memoire,s métadonnées de bibliothèques numériques —,"[""Adam Mendy (nom fictif)""]","[""Dr. Yanis Koné""]",2026,1.0,synthetic
+EVAL_M_0019,memoire,s métadonnées de bibliothèques numériques —,"[""Aya Mendy (nom fictif)""]","[""Dr. Yanis Sarr""]",2026,1.0,synthetic
+EVAL_M_0020,memoire,sage visuel pour la gestion des documents — é,"[""Sami Mendy (nom fictif)""]","[""Dr. Yanis Bah""]",2026,1.0,synthetic
+EVAL_M_0021,memoire,1 des anomalies dans les fonds numériques — é,"[""Salma Traoré (nom fictif)""]","[""Dr. Inès Diallo""]",2025,1.0,synthetic
+EVAL_M_0022,memoire,sage visuel pour la gestion des documents — ét,"[""Yanis Traoré (nom fictif)""]","[""Encaare par"", ""Dr. Inès Mendy""]",,0.75,synthetic
+EVAL_M_0023,memoire,s métadonnées de bibliothèques numériques —,"[""Inès Traoré (nom fictif)""]","[""Dr. Inès Traoré""]",2024,1.0,synthetic
+EVAL_M_0024,memoire,métadonnées de bibliothèques numériques —,"[""Moussa Traoré (nom fictif)""]","[""Dr. Inès Camara""]",2023,1.0,synthetic
+EVAL_M_0025,memoire,sance de formulaires par réseaux récurrents —,"[""Clara Traoré (nom fictif)""]","[""Dr. Inès Sow""]",2023,1.0,synthetic
+EVAL_M_0026,memoire,on d’un moteur de recherche documentaire — é1,"[""Farid Traoré (nom fictif)""]","[""Dr. Inès Barry""]",2026,1.0,synthetic
+EVAL_M_0027,memoire,nt des couvertures par modèles neuronaux — é,"[""Nora Traoré (nom fictif)""]","[""Dr. Inès Diarra""]",2026,1.0,synthetic
+EVAL_M_0028,memoire,sance de formulaires par réseaux récurrents —,"[""Adam Traoré (nom fictif)""]","[""Dr. Inès Koné""]",2026,1.0,synthetic
+EVAL_M_0029,memoire,yn de données sur les pages universitaires — ét,"[""Aya Traoré (nom fictif)""]","[""Dr. Inès Sarr""]",2025,1.0,synthetic
+EVAL_M_0030,memoire,sage visuel pour la gestion des documents — ét,"[""Sami Traoré (nom fictif)""]","[""Dr. Inès Bah""]",2024,1.0,synthetic
+EVAL_M_0031,memoire,e de la qualité des scans patrimoniaux — étude,"[""Salma Camara (nom fictif)""]","[""Dr. Moussa Diallo""]",2024,1.0,synthetic
+EVAL_M_0032,memoire,de la qualité des scans patrimoniaux — étude,"[""Yanis Camara (nom fictif)""]","[""Dr. Moussa Mendy""]",2023,1.0,synthetic
+EVAL_M_0033,memoire,on d’un moteur de recherche documentaire — €,"[""Inès Camara (nom fictif)""]","[""Dr. Moussa Traoré""]",2024,1.0,synthetic
+EVAL_M_0034,memoire,2 de la qualité des scans patrimoniaux — étude,"[""Moussa Camara (nom fictif)""]","[""Dr. Moussa Camara""]",2023,1.0,synthetic
+EVAL_M_0035,memoire,sage visuel pour la gestion des documents — €,"[""Clara Camara (nom fictif)""]","[""Dr. Moussa Sow""]",2024,1.0,synthetic
+EVAL_M_0036,memoire,IVLLIVIUVLINL LL L'IIN LD OLILVLULYO,"[""Farid Camara (nom fictif)""]","[""Dr. Moussa Barry""]",2025,1.0,synthetic
+EVAL_M_0037,memoire,nn de données sur les pages universitaires — é,"[""Nora Camara (nom fictif)""]","[""Dr. Moussa Diarra""]",2025,1.0,synthetic
+EVAL_M_0038,memoire,on d’un moteur de recherche documentaire — ét,"[""Adam Camara (nom fictif)""]","[""Dr. Moussa Koné""]",2023,1.0,synthetic
+EVAL_M_0039,memoire,on d’un moteur de recherche documentaire — é,"[""Aya Camara (nom fictif)""]","[""Dr. Moussa Sarr""]",2025,1.0,synthetic
+EVAL_M_0040,memoire,on de données sur les pages universitaires — é,"[""Sami Camara (nom fictif)""]","[""Dr. Moussa Bah""]",2025,1.0,synthetic
+EVAL_M_0041,memoire,s métadonnées de bibliothèques numériques —,"[""Salma Sow (nom fictif)""]","[""Dr. Clara Diallo""]",2026,1.0,synthetic
+EVAL_M_0042,memoire,n automatique des archives pédagogiques — ét,"[""Yanis Sow (nom fictif)""]","[""Dr. Clara Mendy""]",2024,1.0,synthetic
+EVAL_M_0043,memoire,s métadonnées de bibliothèques numériques —,"[""Inès Sow (nom fictif)""]","[""Dr. Clara Traoré""]",2023,1.0,synthetic
+EVAL_M_0044,memoire,ssage visuel pour la gestion des documents —,"[""Moussa Sow (nom fictif)""]","[""Dr. Clara Camara""]",2024,1.0,synthetic
+EVAL_M_0045,memoire,on d’un moteur de recherche documentaire — €,"[""Clara Sow (nom fictif)""]","[""Dr. Clara Sow""]",2023,1.0,synthetic
+EVAL_M_0046,memoire,LIL IMIVLINL LE LIN L'LILVLLO,"[""Farid Sow (nom fictif)""]","[""Dr. Clara Barry""]",2026,1.0,synthetic
+EVAL_M_0047,memoire,nt des couvertures par modèles neuronaux — é,"[""Nora Sow (nom fictif)""]","[""Dr. Clara Diarra""]",2025,1.0,synthetic
+EVAL_M_0048,memoire,yn de données sur les pages universitaires — ét,"[""Adam Sow (nom fictif)""]","[""Dr. Clara Koné""]",2025,1.0,synthetic
+EVAL_M_0049,memoire,e de la qualité des scans patrimoniaux — étude,"[""Aya Sow (nom fictif)""]","[""Dr. Clara Sarr""]",2026,1.0,synthetic
+EVAL_M_0050,memoire,sage visuel pour la gestion des documents — ét,"[""Sami Sow (nom fictif)""]","[""Dr. Clara Bah""]",2024,1.0,synthetic
+EVAL_M_0051,memoire,e de la qualité des scans patrimoniaux — étude,"[""Salma Barry (nom fictif)""]","[""Dr. Farid Diallo""]",2024,1.0,synthetic
+EVAL_M_0052,memoire,n d'un moteur de recherche documentaire — },"[""Yanis Barry (nom fictif)""]","[""Dr. Farid Mendy""]",2024,1.0,synthetic
+EVAL_M_0053,memoire,sance de formulaires par réseaux récurrents —,"[""Inès Barry (nom fictif)""]","[""Dr. Farid Traoré""]",2025,1.0,synthetic
+EVAL_M_0054,memoire,de la qualité des scans patrimoniaux — étude,"[""Moussa Barry (nom fictif)""]","[""Dr. Farid Camara""]",2023,1.0,synthetic
+EVAL_M_0055,memoire,nt des couvertures par modèles neuronaux — é,"[""Clara Barry (nom fictif)""]","[""Dr. Farid Sow""]",2026,1.0,synthetic
+EVAL_M_0056,memoire,n automatique des archives pédagogiques — é,"[""Farid Barry (nom fictif)""]","[""Dr. Farid Barry""]",2026,1.0,synthetic
+EVAL_M_0057,memoire,n automatique des archives pédagogiques — é,"[""Nora Barry (nom fictif)""]","[""Dr. Farid Diarra""]",2025,1.0,synthetic
+EVAL_M_0058,memoire,ss métadonnées de bibliothèques numériques —,"[""Adam Barry (nom fictif)""]","[""Dr. Farid Koné""]",2023,1.0,synthetic
+EVAL_M_0059,memoire,s métadonnées de bibliothèques numériques —,"[""Aya Barry (nom fictif)""]","[""Dr. Farid Sarr""]",2024,1.0,synthetic
+EVAL_M_0060,memoire,métadonnées de bibliothèques numériques —,"[""Sami Barry (nom fictif)""]","[""Dr. Farid Bah""]",2025,1.0,synthetic
+EVAL_M_0061,memoire,on d’un moteur de recherche documentaire — «,"[""Salma Diarra (nom fictif)""]","[""Dr. Nora Diallo""]",2023,1.0,synthetic
+EVAL_M_0062,memoire,5 métadonnées de bibliothèques numériques —,"[""Yanis Diarra (nom fictif)""]","[""eEncaare par"", ""Dr. Nora Mendy""]",2026,1.0,synthetic
+EVAL_M_0063,memoire,on d’un moteur de recherche documentaire — «,"[""Inès Diarra (nom fictif)""]","[""Dr. Nora Traoré""]",2023,1.0,synthetic
+EVAL_M_0064,memoire,des anomalies dans les fonds numériques — €,"[""Moussa Diarra (nom fictif)""]","[""Dr. Nora Camara""]",2023,1.0,synthetic
+EVAL_M_0065,memoire,tion multimodale de dossiers académiques — €,"[""Clara Diarra (nom fictif)""]","[""Dr. Nora Sow""]",2026,1.0,synthetic
+EVAL_M_0066,memoire,IVIL IVIUVIINL LVL L'IIN LD OLILVULYO,"[""Farid Diarra (nom fictif)""]","[""Dr. Nora Barry""]",2023,1.0,synthetic
+EVAL_M_0067,memoire,yn d’un moteur de recherche documentaire — «,"[""Nora Diarra (nom fictif)""]","[""Dr. Nora Diarra""]",2025,1.0,synthetic
+EVAL_M_0068,memoire,ition multimodale de dossiers académiques — é,"[""Adam Diarra (nom fictif)""]","[""Dr. Nora Koné""]",2026,1.0,synthetic
+EVAL_M_0069,memoire,e de la qualité des scans patrimoniaux — étude,"[""Aya Diarra (nom fictif)""]","[""Dr. Nora Sarr""]",2024,1.0,synthetic
+EVAL_M_0070,memoire,nt des couvertures par modèles neuronaux — ét,"[""Sami Diarra (nom fictif)""]","[""Dr. Nora Bah""]",2026,1.0,synthetic
+EVAL_M_0071,memoire,tion multimodale de dossiers académiques — €,"[""Salma Koné (nom fictif)""]","[""Dr. Adam Diallo""]",2025,1.0,synthetic
+EVAL_M_0072,memoire,on d'un moteur de recherche documentaire —,"[""Yanis Koné (nom fictif)""]","[""Dr. Adam Mendy""]",2026,1.0,synthetic
+EVAL_M_0073,memoire,ssage visuel pour la gestion des documents — €,"[""Inès Koné (nom fictif)""]","[""Dr. Adam Traoré""]",2026,1.0,synthetic
+EVAL_M_0074,memoire,des anomalies dans les fonds numériques — «,"[""Moussa Koné (nom fictif)""]","[""Dr. Adam Camara""]",2023,1.0,synthetic
+EVAL_M_0075,memoire,on d’un moteur de recherche documentaire — €,"[""Clara Koné (nom fictif)""]","[""Dr. Adam Sow""]",2025,1.0,synthetic
+EVAL_M_0076,memoire,ation multimodale de dossiers académiques — «,"[""Farid Koné (nom fictif)""]","[""Dr. Adam Barry""]",2026,1.0,synthetic
+EVAL_M_0077,memoire,yn d’un moteur de recherche documentaire — «,"[""Nora Koné (nom fictif)""]","[""Dr. Adam Diarra""]",2024,1.0,synthetic
+EVAL_M_0078,memoire,nt des couvertures par modèles neuronaux — ét,"[""Adam Koné (nom fictif)""]","[""Dr. Adam Koné""]",2023,1.0,synthetic
+EVAL_M_0079,memoire,yn automatique des archives pédagogiques — é,"[""Aya Koné (nom fictif)""]","[""Dr. Adam Sarr""]",2025,1.0,synthetic
+EVAL_M_0080,memoire,sage visuel pour la gestion des documents — «,"[""Sami Koné (nom fictif)""]","[""Dr. Adam Bah""]",2024,1.0,synthetic
+EVAL_M_0081,memoire,ssage visuel pour la gestion des documents — €,"[""Salma Sarr (nom fictif)""]","[""Dr. Aya Diallo""]",2023,1.0,synthetic
+EVAL_M_0082,memoire,> de la qualité des scans patrimoniaux — étude,"[""Yanis Sarr (nom fictif)""]","[""Dr. Aya Mendy""]",2026,1.0,synthetic
+EVAL_M_0083,memoire,ssage visuel pour la gestion des documents — é,"[""Inès Sarr (nom fictif)""]","[""Dr. Aya Traoré""]",2024,1.0,synthetic
+EVAL_M_0084,memoire,métadonnées de bibliothèques numériques —,"[""Moussa Sarr (nom fictif)""]","[""Dr. Aya Camara""]",2026,1.0,synthetic
+EVAL_M_0085,memoire,yn automatique des archives pédagogiques — é,"[""Clara Sarr (nom fictif)""]","[""Dr. Aya Sow""]",2025,1.0,synthetic
+EVAL_M_0086,memoire,LIL IMIVLINL LE LIN L'LILVLLO,"[""Farid Sarr (nom fictif)""]","[""Dr. Aya Barry""]",2023,1.0,synthetic
+EVAL_M_0087,memoire,nt des couvertures par modèles neuronaux — é,"[""Nora Sarr (nom fictif)""]","[""Dr. Aya Diarra""]",2025,1.0,synthetic
+EVAL_M_0088,memoire,s de la qualité des scans patrimoniaux — étude,"[""Adam Sarr (nom fictif)""]","[""Dr. Aya Koné""]",2024,1.0,synthetic
+EVAL_M_0089,memoire,s métadonnées de bibliothèques numériques —,"[""Aya Sarr (nom fictif)""]","[""Dr. Aya Sarr""]",2024,1.0,synthetic
+EVAL_M_0090,memoire,e de la qualité des scans patrimoniaux — étude,"[""Sami Sarr (nom fictif)""]","[""Dr. Aya Bah""]",2025,1.0,synthetic
+EVAL_M_0091,memoire,on automatique des archives pédagogiques — é,"[""Salma Bah (nom fictif)""]","[""Dr. Sami Diallo""]",2024,1.0,synthetic
+EVAL_M_0092,memoire,sance de formulaires par réseaux récurrents —,"[""Yanis Bah (nom fictif)""]","[""Dr. Sami Mendy""]",2024,1.0,synthetic
+EVAL_M_0093,memoire,nt des couvertures par modèles neuronaux — é,"[""Inès Bah (nom fictif)""]","[""Dr. Sami Traoré""]",2025,1.0,synthetic
+EVAL_M_0094,memoire,ion multimodale de dossiers académiques — €,"[""Moussa Bah (nom fictif)""]","[""Dr. Sami Camara""]",2025,1.0,synthetic
+EVAL_M_0095,memoire,sage visuel pour la gestion des documents — €,"[""Clara Bah (nom fictif)""]","[""Dr. Sami Sow""]",2023,1.0,synthetic
+EVAL_M_0096,memoire,on de données sur les pages universitaires — é,"[""Farid Bah (nom fictif)""]","[""Dr Sami Barry""]",2023,1.0,synthetic
+EVAL_M_0097,memoire,yn d’un moteur de recherche documentaire — «,"[""Nora Bah (nom fictif)""]","[""Dr. Sami Diarra""]",2023,1.0,synthetic
+EVAL_M_0098,memoire,1 des anomalies dans les fonds numériques — ét,"[""Adam Bah (nom fictif)""]","[""Dr. Sami Koné""]",2023,1.0,synthetic
+EVAL_M_0099,memoire,on d’un moteur de recherche documentaire — é,"[""Aya Bah (nom fictif)""]","[""Dr. Sami Sarr""]",2025,1.0,synthetic
+EVAL_M_0100,memoire,1 automatique des archives pédagogiques — é,"[""Sami Bah (nom fictif)""]","[""Dr. Sami Bah""]",2025,1.0,synthetic

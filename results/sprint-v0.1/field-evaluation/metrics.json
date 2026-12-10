@@ -7,20 +7,20 @@
     "false_positive": 0,
     "false_negative": 0
   },
-  "field_exact_rate": 0.0,
-  "field_exact_count": 0,
+  "field_exact_rate": 0.735,
+  "field_exact_count": 294,
   "field_count": 400,
   "field_page_exact_rate": 0.0,
   "field_pages_exact": 0,
   "field_pages_evaluated": 100,
   "field_documents": 100,
   "box_ap50_by_class": {
-    "titre": 0.0,
-    "auteurs": 0.0,
-    "encadrants": 0.0,
-    "annee": 0.0
+    "titre": 1.0,
+    "auteurs": 0.9863366336633645,
+    "encadrants": 0.941782178217821,
+    "annee": 0.6936633663366326
   },
-  "map50": 0.0,
+  "map50": 0.9054455445544545,
   "localization_modes": {
     "yolo": 0,
     "regression": 100,
