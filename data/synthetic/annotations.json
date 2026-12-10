@@ -1,0 +1,7120 @@
+[
+  {
+    "doc_id": "SYN_M_0001",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Biloa\nEncadré par\nDr. Ibrahim Fopa\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Fopa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0002",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Amina Meka\nEncadré par\nDr. Lina Kouam\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Amina Meka"
+      ],
+      "encadrants": [
+        "Dr. Lina Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0003",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Meka\nEncadré par\nDr. Noah Kouam\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Meka"
+      ],
+      "encadrants": [
+        "Dr. Noah Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0004",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Ndi\nEncadré par\nDr. Noah Kouam\n2025",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Kouam"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0006",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Maya Ndi\nEncadré par\nDr. Elias Kouam\n2024",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Kouam"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0007",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Noah Ndi\nEncadré par\nDr. Maya Meka\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0008",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Noah Meka\nEncadré par\nDr. Elias Kouam\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Noah Meka"
+      ],
+      "encadrants": [
+        "Dr. Elias Kouam"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0011",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Biloa\nEncadré par\nDr. Ibrahim Biloa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0012",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Ndi\nEncadré par\nDr. Amina Meka\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0013",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Kouam\nEncadré par\nDr. Elias Kouam\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Elias Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0014",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Biloa\nEncadré par\nDr. Noah Fopa\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Biloa"
+      ],
+      "encadrants": [
+        "Dr. Noah Fopa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0015",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Amina Meka\nEncadré par\nDr. Maya Biloa\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Amina Meka"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0016",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Kouam\nEncadré par\nDr. Amina Biloa\n2025",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Amina Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0017",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Ndi\nEncadré par\nDr. Noah Meka\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0018",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Noah Ndi\nEncadré par\nDr. Maya Biloa\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0019",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Maya Meka\nEncadré par\nDr. Amina Biloa\n2026",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Maya Meka"
+      ],
+      "encadrants": [
+        "Dr. Amina Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0020",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Maya Talla\nEncadré par\nDr. Maya Meka\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Maya Talla"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0021",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Noah Fopa\nEncadré par\nDr. Amina Talla\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Noah Fopa"
+      ],
+      "encadrants": [
+        "Dr. Amina Talla"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0022",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Elias Meka\nEncadré par\nDr. Maya Kouam\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Elias Meka"
+      ],
+      "encadrants": [
+        "Dr. Maya Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0024",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Ndi\nEncadré par\nDr. Elias Fopa\n2026",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Fopa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0025",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Noah Fopa\nEncadré par\nDr. Amina Ndi\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Noah Fopa"
+      ],
+      "encadrants": [
+        "Dr. Amina Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0026",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Elias Fopa\nEncadré par\nDr. Lina Biloa\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Elias Fopa"
+      ],
+      "encadrants": [
+        "Dr. Lina Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0027",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Elias Fopa\nEncadré par\nDr. Maya Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Elias Fopa"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0028",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Noah Ndi\nEncadré par\nDr. Amina Biloa\n2026",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0029",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Biloa\nEncadré par\nDr. Maya Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Biloa"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0030",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Ndi\nEncadré par\nDr. Ibrahim Kouam\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0031",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Ndi\nEncadré par\nDr. Ibrahim Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Ndi"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0032",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Noah Talla\nEncadré par\nDr. Maya Meka\n2025",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Noah Talla"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0033",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Noah Fopa\nEncadré par\nDr. Noah Ndi\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Noah Fopa"
+      ],
+      "encadrants": [
+        "Dr. Noah Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0035",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Noah Kouam\nEncadré par\nDr. Ibrahim Kouam\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Noah Kouam"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Kouam"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0036",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Fopa\nEncadré par\nDr. Amina Meka\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Fopa"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0037",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Elias Biloa\nEncadré par\nDr. Lina Talla\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Elias Biloa"
+      ],
+      "encadrants": [
+        "Dr. Lina Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0039",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Noah Kouam\nEncadré par\nDr. Noah Biloa\n2023",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Noah Kouam"
+      ],
+      "encadrants": [
+        "Dr. Noah Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0040",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Elias Ndi\nEncadré par\nDr. Elias Fopa\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Elias Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Fopa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0043",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Noah Kouam\nEncadré par\nDr. Elias Ndi\n2024",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Noah Kouam"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0044",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Biloa\nEncadré par\nDr. Ibrahim Talla\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Talla"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0045",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Noah Kouam\nEncadré par\nDr. Noah Ndi\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Noah Kouam"
+      ],
+      "encadrants": [
+        "Dr. Noah Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0046",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Ibrahim Fopa\nEncadré par\nDr. Maya Meka\n2026",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Ibrahim Fopa"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0047",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Kouam\nEncadré par\nDr. Ibrahim Kouam\n2023",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0048",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Ndi\nEncadré par\nDr. Lina Fopa\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Lina Fopa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0049",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Ibrahim Fopa\nEncadré par\nDr. Elias Biloa\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Ibrahim Fopa"
+      ],
+      "encadrants": [
+        "Dr. Elias Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0050",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Kouam\nEncadré par\nDr. Amina Meka\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Kouam"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0053",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Amina Ndi\nEncadré par\nDr. Amina Kouam\n2023",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0054",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Kouam\nEncadré par\nDr. Noah Meka\n2026",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0055",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Biloa\nEncadré par\nDr. Noah Biloa\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Noah Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0057",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Noah Talla\nEncadré par\nDr. Amina Meka\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Noah Talla"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0059",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Biloa\nEncadré par\nDr. Elias Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0060",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Biloa\nEncadré par\nDr. Elias Meka\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0061",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Talla\nEncadré par\nDr. Amina Talla\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Talla"
+      ],
+      "encadrants": [
+        "Dr. Amina Talla"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0063",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Biloa\nEncadré par\nDr. Lina Fopa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Biloa"
+      ],
+      "encadrants": [
+        "Dr. Lina Fopa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0064",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Elias Meka\nEncadré par\nDr. Elias Talla\n2025",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Elias Meka"
+      ],
+      "encadrants": [
+        "Dr. Elias Talla"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0065",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Elias Biloa\nEncadré par\nDr. Elias Biloa\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Elias Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0066",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Amina Kouam\nEncadré par\nDr. Lina Kouam\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Amina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Lina Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0068",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Talla\nEncadré par\nDr. Maya Kouam\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Talla"
+      ],
+      "encadrants": [
+        "Dr. Maya Kouam"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0069",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Elias Meka\nEncadré par\nDr. Noah Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Elias Meka"
+      ],
+      "encadrants": [
+        "Dr. Noah Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0070",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Amina Biloa\nEncadré par\nDr. Lina Biloa\n2023",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Amina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Lina Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0071",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Elias Ndi\nEncadré par\nDr. Noah Fopa\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Elias Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Fopa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0073",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Amina Ndi\nEncadré par\nDr. Ibrahim Meka\n2026",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0074",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Lina Biloa\nEncadré par\nDr. Elias Kouam\n2024",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Lina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Kouam"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0076",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Amina Ndi\nEncadré par\nDr. Noah Kouam\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Kouam"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0077",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Maya Ndi\nEncadré par\nDr. Noah Kouam\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0078",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Fopa\nEncadré par\nDr. Elias Biloa\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Fopa"
+      ],
+      "encadrants": [
+        "Dr. Elias Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0079",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Noah Ndi\nEncadré par\nDr. Lina Talla\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Lina Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0080",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Maya Kouam\nEncadré par\nDr. Maya Meka\n2023",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Maya Kouam"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0081",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Meka\nEncadré par\nDr. Noah Biloa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Meka"
+      ],
+      "encadrants": [
+        "Dr. Noah Biloa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0083",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Ibrahim Meka\nEncadré par\nDr. Ibrahim Biloa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Ibrahim Meka"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0084",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Amina Ndi\nEncadré par\nDr. Noah Fopa\n2023",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Fopa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0085",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Talla\nEncadré par\nDr. Ibrahim Ndi\n2024",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Talla"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0086",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Biloa\nEncadré par\nDr. Lina Ndi\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Lina Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0087",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Kouam\nEncadré par\nDr. Maya Biloa\n2026",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Kouam"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0088",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Lina Ndi\nEncadré par\nDr. Lina Fopa\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Lina Fopa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0089",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Elias Biloa\nEncadré par\nDr. Maya Biloa\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Elias Biloa"
+      ],
+      "encadrants": [
+        "Dr. Maya Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0090",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Elias Talla\nEncadré par\nDr. Elias Talla\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Elias Talla"
+      ],
+      "encadrants": [
+        "Dr. Elias Talla"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0091",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Amina Talla\nEncadré par\nDr. Elias Ndi\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Amina Talla"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0093",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Fopa\nEncadré par\nDr. Amina Meka\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Fopa"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0095",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Ndi\nEncadré par\nDr. Elias Biloa\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0096",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Ndi\nEncadré par\nDr. Amina Talla\n2024",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0097",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Lina Biloa\nEncadré par\nDr. Amina Ndi\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Lina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Amina Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0098",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Amina Talla\nEncadré par\nDr. Noah Fopa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Amina Talla"
+      ],
+      "encadrants": [
+        "Dr. Noah Fopa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0099",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Amina Biloa\nEncadré par\nDr. Ibrahim Talla\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Amina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0100",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Elias Meka\nEncadré par\nDr. Lina Biloa\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Elias Meka"
+      ],
+      "encadrants": [
+        "Dr. Lina Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0101",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Noah Biloa\nEncadré par\nDr. Elias Fopa\n2026",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Noah Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Fopa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0102",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Ndi\nEncadré par\nDr. Amina Ndi\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Ndi"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0103",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Maya Biloa\nEncadré par\nDr. Maya Meka\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Maya Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0104",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Maya Ndi\nEncadré par\nDr. Ibrahim Biloa\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0105",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Amina Ndi\nEncadré par\nDr. Elias Ndi\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0106",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Amina Fopa\nEncadré par\nDr. Noah Talla\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Amina Fopa"
+      ],
+      "encadrants": [
+        "Dr. Noah Talla"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0107",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Amina Kouam\nEncadré par\nDr. Lina Fopa\n2024",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Amina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Lina Fopa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0108",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Fopa\nEncadré par\nDr. Noah Talla\n2024",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Fopa"
+      ],
+      "encadrants": [
+        "Dr. Noah Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0109",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Fopa\nEncadré par\nDr. Lina Talla\n2025",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Fopa"
+      ],
+      "encadrants": [
+        "Dr. Lina Talla"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0110",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Ibrahim Fopa\nEncadré par\nDr. Amina Kouam\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Ibrahim Fopa"
+      ],
+      "encadrants": [
+        "Dr. Amina Kouam"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0111",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Elias Fopa\nEncadré par\nDr. Lina Meka\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Elias Fopa"
+      ],
+      "encadrants": [
+        "Dr. Lina Meka"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0112",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Kouam\nEncadré par\nDr. Amina Talla\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Kouam"
+      ],
+      "encadrants": [
+        "Dr. Amina Talla"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0113",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Elias Talla\nEncadré par\nDr. Elias Ndi\n2025",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Elias Talla"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0114",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Elias Biloa\nEncadré par\nDr. Amina Kouam\n2023",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Elias Biloa"
+      ],
+      "encadrants": [
+        "Dr. Amina Kouam"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0115",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Meka\nEncadré par\nDr. Lina Ndi\n2024",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Meka"
+      ],
+      "encadrants": [
+        "Dr. Lina Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0116",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Talla\nEncadré par\nDr. Amina Meka\n2025",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Talla"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0117",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Lina Meka\nEncadré par\nDr. Maya Kouam\n2026",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Lina Meka"
+      ],
+      "encadrants": [
+        "Dr. Maya Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0118",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Ndi\nEncadré par\nDr. Noah Ndi\n2025",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0119",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Noah Fopa\nEncadré par\nDr. Noah Meka\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Noah Fopa"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0120",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Amina Ndi\nEncadré par\nDr. Noah Meka\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0121",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Ibrahim Meka\nEncadré par\nDr. Ibrahim Biloa\n2023",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Ibrahim Meka"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0122",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Amina Ndi\nEncadré par\nDr. Lina Kouam\n2026",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Amina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Lina Kouam"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0124",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Amina Fopa\nEncadré par\nDr. Lina Ndi\n2024",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Amina Fopa"
+      ],
+      "encadrants": [
+        "Dr. Lina Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0125",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Elias Ndi\nEncadré par\nDr. Maya Ndi\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Elias Ndi"
+      ],
+      "encadrants": [
+        "Dr. Maya Ndi"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0126",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Maya Biloa\nEncadré par\nDr. Ibrahim Kouam\n2025",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Kouam"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0127",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Noah Meka\nEncadré par\nDr. Noah Ndi\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Noah Meka"
+      ],
+      "encadrants": [
+        "Dr. Noah Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0128",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Ndi\nEncadré par\nDr. Amina Talla\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Talla"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0129",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Maya Ndi\nEncadré par\nDr. Amina Ndi\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Amina Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0130",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Ibrahim Kouam\nEncadré par\nDr. Noah Meka\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Ibrahim Kouam"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0131",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Elias Fopa\nEncadré par\nDr. Ibrahim Biloa\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Elias Fopa"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0132",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Lina Meka\nEncadré par\nDr. Elias Fopa\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Lina Meka"
+      ],
+      "encadrants": [
+        "Dr. Elias Fopa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0134",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Ibrahim Biloa\nEncadré par\nDr. Elias Talla\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Ibrahim Biloa"
+      ],
+      "encadrants": [
+        "Dr. Elias Talla"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0135",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nExtraction de métadonnées dans les archives numériques\nPrésenté par Elias Talla\nEncadré par\nDr. Lina Fopa\n2025",
+    "fields": {
+      "titre": "Extraction de métadonnées dans les archives numériques",
+      "auteurs": [
+        "Elias Talla"
+      ],
+      "encadrants": [
+        "Dr. Lina Fopa"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0136",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Ndi\nEncadré par\nDr. Noah Fopa\n2023",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Ndi"
+      ],
+      "encadrants": [
+        "Dr. Noah Fopa"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0137",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Maya Fopa\nEncadré par\nDr. Noah Meka\n2026",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Maya Fopa"
+      ],
+      "encadrants": [
+        "Dr. Noah Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0138",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.46,
+          0.82,
+          0.6000000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6399999999999999,
+          0.85,
+          0.7899999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.86,
+          0.68,
+          0.9400000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Kouam\nEncadré par\nDr. Elias Ndi\n2025",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Kouam"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_M_0139",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nArchivage intelligent des mémoires universitaires\nPrésenté par Maya Meka\nEncadré par\nDr. Lina Meka\n2024",
+    "fields": {
+      "titre": "Archivage intelligent des mémoires universitaires",
+      "auteurs": [
+        "Maya Meka"
+      ],
+      "encadrants": [
+        "Dr. Lina Meka"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0140",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Talla\nEncadré par\nDr. Lina Ndi\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Talla"
+      ],
+      "encadrants": [
+        "Dr. Lina Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0141",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Lina Biloa\nEncadré par\nDr. Lina Meka\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Lina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Lina Meka"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0142",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Lina Ndi\nEncadré par\nDr. Elias Ndi\n2023",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Lina Ndi"
+      ],
+      "encadrants": [
+        "Dr. Elias Ndi"
+      ],
+      "annee": 2023
+    }
+  },
+  {
+    "doc_id": "SYN_M_0144",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Amina Talla\nEncadré par\nDr. Amina Meka\n2026",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Amina Talla"
+      ],
+      "encadrants": [
+        "Dr. Amina Meka"
+      ],
+      "annee": 2026
+    }
+  },
+  {
+    "doc_id": "SYN_M_0145",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Maya Biloa\nEncadré par\nDr. Noah Ndi\n2024",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Maya Biloa"
+      ],
+      "encadrants": [
+        "Dr. Noah Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0146",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.49000000000000005,
+          0.82,
+          0.6300000000000001
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6599999999999999,
+          0.85,
+          0.8099999999999999
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.88,
+          0.68,
+          0.9600000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Ibrahim Kouam\nEncadré par\nDr. Amina Ndi\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Ibrahim Kouam"
+      ],
+      "encadrants": [
+        "Dr. Amina Ndi"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0147",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.53,
+          0.82,
+          0.6699999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.7,
+          0.85,
+          0.85
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.8999999999999999,
+          0.68,
+          0.98
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Elias Talla\nEncadré par\nDr. Amina Fopa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Elias Talla"
+      ],
+      "encadrants": [
+        "Dr. Amina Fopa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0149",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.54,
+          0.82,
+          0.6799999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.71,
+          0.85,
+          0.86
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.9099999999999999,
+          0.68,
+          0.99
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nAnalyse de documents académiques par apprentissage profond\nPrésenté par Amina Meka\nEncadré par\nDr. Ibrahim Biloa\n2024",
+    "fields": {
+      "titre": "Analyse de documents académiques par apprentissage profond",
+      "auteurs": [
+        "Amina Meka"
+      ],
+      "encadrants": [
+        "Dr. Ibrahim Biloa"
+      ],
+      "annee": 2024
+    }
+  },
+  {
+    "doc_id": "SYN_M_0150",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nReconnaissance automatique des pages de garde\nPrésenté par Lina Biloa\nEncadré par\nDr. Maya Ndi\n2025",
+    "fields": {
+      "titre": "Reconnaissance automatique des pages de garde",
+      "auteurs": [
+        "Lina Biloa"
+      ],
+      "encadrants": [
+        "Dr. Maya Ndi"
+      ],
+      "annee": 2025
+    }
+  },
+  {
+    "doc_id": "SYN_A_0152",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 152\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0153",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 153\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0154",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 154\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0155",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 155\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0156",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 156\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0157",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 157\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0158",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 158\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0159",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 159\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0162",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 162\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0163",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 163\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0164",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 164\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0165",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 165\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0166",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 166\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0167",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 167\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0168",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 168\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0169",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 169\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0170",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 170\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0171",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 171\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0172",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 172\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0173",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 173\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0174",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 174\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0175",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 175\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0176",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 176\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0177",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 177\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0178",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 178\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0179",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 179\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0180",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 180\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0181",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 181\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0185",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 185\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0186",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 186\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0188",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 188\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0189",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 189\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0190",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 190\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0191",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 191\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0192",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 192\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0193",
+    "boxes": [],
+    "transcription": "Facture de fournitures de bureau\nDocument de démonstration numéro 193\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0194",
+    "boxes": [],
+    "transcription": "Article sur les réseaux de neurones\nDocument de démonstration numéro 194\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0195",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 195\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0197",
+    "boxes": [],
+    "transcription": "Reçu de paiement et bon de commande\nDocument de démonstration numéro 197\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0198",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 198\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0199",
+    "boxes": [],
+    "transcription": "Sommaire du rapport trimestriel\nDocument de démonstration numéro 199\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_A_0200",
+    "boxes": [],
+    "transcription": "Programme des conférences scientifiques\nDocument de démonstration numéro 200\nContenu synthétique sans données réelles.\nCette page sert uniquement de classe bruit.\nExemple de ligne pour le test du pipeline.",
+    "fields": {
+      "titre": "",
+      "auteurs": [],
+      "encadrants": [],
+      "annee": null
+    }
+  },
+  {
+    "doc_id": "SYN_M_0005",
+    "boxes": [
+      {
+        "label": "titre",
+        "bbox": [
+          0.12,
+          0.2,
+          0.88,
+          0.44
+        ]
+      },
+      {
+        "label": "auteurs",
+        "bbox": [
+          0.18,
+          0.51,
+          0.82,
+          0.6499999999999999
+        ]
+      },
+      {
+        "label": "encadrants",
+        "bbox": [
+          0.15,
+          0.6799999999999999,
+          0.85,
+          0.83
+        ]
+      },
+      {
+        "label": "annee",
+        "bbox": [
+          0.32,
+          0.87,
+          0.68,
+          0.9500000000000001
+        ]
+      }
+    ],
+    "transcription": "Université document synthétique\nMaster 1 Informatique\nMémoire de fin d’études\nClassification de rapports et mémoires par vision artificielle\nPrésenté par Maya Meka\nEncadré par\nDr. Elias Fopa\n2024",
+    "fields": {
+      "titre": "Classification de rapports et mémoires par vision artificielle",
+      "auteurs": [
+        "Maya Meka"
+      ],
+      "encadrants": [
+        "Dr. Elias Fopa"
+      ],
+      "annee": 2024
+    }
+  }
+]

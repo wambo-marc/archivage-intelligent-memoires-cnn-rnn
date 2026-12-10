@@ -1,0 +1,28 @@
+{
+  "source_type": "synthetic",
+  "generator": "synthetic templates rendered in-session; Python CLI regeneration is documented",
+  "generated_date": "2026-12-10",
+  "total_pages": 200,
+  "memory_covers": 150,
+  "noise_pages": 50,
+  "annotated_memory_covers": 150,
+  "public_train_validation_pages": 170,
+  "sealed_test_pages": 30,
+  "split_counts": {
+    "train": 140,
+    "validation": 30,
+    "test": 30
+  },
+  "test_by_class": {
+    "memoire": 22,
+    "autre": 8
+  },
+  "test_by_memory_year": {
+    "2023": 6,
+    "2024": 5,
+    "2025": 6,
+    "2026": 5
+  },
+  "interannotator_agreement": "not_applicable: generated synthetic ground truth; no human annotation agreement claimed",
+  "sealed_archive_sha256": "4e7b5a33e482c9e9483f9ec9c64fa638a402bdaaf62313c347d7941ad01d60a3"
+}
