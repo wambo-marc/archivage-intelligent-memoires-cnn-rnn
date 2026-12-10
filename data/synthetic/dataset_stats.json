@@ -23,6 +23,6 @@
     "2025": 6,
     "2026": 5
   },
-  "interannotator_agreement": "not_applicable: generated synthetic ground truth; no human annotation agreement claimed",
+  "interannotator_agreement": "not_applicable: generated synthetic ground truth; no human agreement claimed",
   "sealed_archive_sha256": "4e7b5a33e482c9e9483f9ec9c64fa638a402bdaaf62313c347d7941ad01d60a3"
 }
