@@ -17,18 +17,39 @@ Base commune du projet de classe (sprint du 8 au 20 décembre 2026). Le système
 
 Aucun scan d’archive sans accord écrit. Si l’accès n’est pas accordé à temps, employer le jeu synthétique et le signaler comme tel. Les scans, transcriptions nominatives, mots de passe et archives de test scellées restent hors du dépôt Git. Les poids entraînés par le projet sont à inclure au dépôt s’ils restent sous la limite GitHub; les poids préentraînés téléchargés et les fichiers de cache restent hors Git. Les schémas de `schemas/` définissent les échanges entre équipes.
 
-## État au 10 décembre 2026 — J3
+## Résultats mesurés — sprint v0.1 (10 décembre 2026)
 
-Le dépôt contient les contrats, les modules du pipeline, le générateur, les scripts d’entraînement/évaluation et le jeu synthétique de 200 pages : 170 pages publiques train/validation et 30 pages dans le test scellé. Un second jeu indépendant de 100 couvertures inédites est scellé pour mesurer l’extraction sur 100 pages. Ses images sont des PNG générés avec le renderer bitmap intégré à cette session; la commande Python de régénération produit des JPEG avec les mêmes champs et gabarits. Les deux jeux sont explicitement synthétiques; aucun accord d’annotation humaine n’est revendiqué. Les tests, l’entraînement, les métriques et le rapport final ne sont pas encore vérifiés/exécutés; aucun score n’est annoncé.
+La validation hébergée [GitHub Actions](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/actions/runs/48527047806) a terminé avec succès. Le code entraîné est à la révision [90c58ec](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/commit/90c58ec7bacd089fcbb14bc08049a63c3176ad20); les poids, résultats et le rapport PDF sont archivés dans le dépôt au commit de résultats.
 
-Dans cette session, les images et archives ont été produites par un renderer JavaScript intégré, puis leur ZIP et leur enveloppe AES-GCM ont été vérifiés dans ce runtime. Le générateur Python du dépôt reste la voie de régénération recommandée après installation des dépendances.
+Le jeu principal comprend 200 pages synthétiques : 140 pour l’entraînement, 30 pour la validation et 30 pour le test scellé. Le test principal n’a pas été ouvert. Le jeu indépendant contient 100 couvertures positives inédites et 400 champs attendus; il n’a servi ni à l’entraînement ni à la validation.
+
+| Mesure indépendante (100 couvertures synthétiques) | Résultat |
+| --- | ---: |
+| Pages traitées sans erreur | 100/100 |
+| Rappel et précision sur les couvertures positives | 100 % / 100 % |
+| Champs exactement extraits | 294/400 (73,5 %) |
+| Pages avec les quatre champs exacts | 0/100 (0 %) |
+| mAP@0,5 des quatre zones | 0,905 |
+| AP@0,5 titre / auteurs / encadrants / année | 1,000 / 0,986 / 0,942 / 0,694 |
+| Mode de localisation exécuté | Régression, 100/100 pages |
+
+Les 100 pages de classification sont positives : ces chiffres ne mesurent pas les faux positifs sur les pages de bruit. Le taux d’exactitude des champs dépasse le seuil de 55 % du brief, mais aucune page n’a les quatre champs entièrement exacts; l’extraction demande donc encore du travail. Ces résultats synthétiques ne prédisent pas les performances sur de vrais scans.
+
+MobileNetV3 et le GRU ont été entraînés 5 époques chacun; le régresseur de zones, 100 époques. L’entraînement a utilisé 140 pages train et 30 validation, sur CPU. La meilleure exactitude de validation enregistrée est de 100 % pour chaque classifieur; la perte Smooth L1 du régresseur est 0,000061. Ruff et les 25 tests pytest ont réussi dans le workflow. Le rapport généré fait 2 pages (limite : 5).
+
+- [Rapport PDF v0.1](output/pdf/rapport-sprint-v0.1.pdf)
+- [Métriques détaillées et métadonnées du run](results/sprint-v0.1/run_metadata.json)
+- [Catalogue CSV des 100 pages](results/sprint-v0.1/field-evaluation/catalogue.csv)
+- [Artefact complet du workflow](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/actions/runs/48527047806/artifacts/16395033527)
+
+Le test principal de 30 pages reste scellé jusqu’au 18 décembre 2026. Il devra être évalué après cette date, et ses résultats seront distingués de ceux du lot indépendant.
 
 ## Navigation
 
 - [Plan global](docs/plan-global.md)
 - [Contrat de données](docs/contrat-donnees.md)
 - [Gouvernance des données](docs/gouvernance-donnees.md)
-- [Rapport technique en brouillon](docs/rapport-brouillon.md)
+- [Rapport d’étape et résultats v0.1](docs/rapport-brouillon.md)
 - Schémas JSON : `schemas/`
 - Pipeline : `archivage/`
 
@@ -105,4 +126,4 @@ Par défaut, le script lance pytest, Ruff, l’entraînement MobileNetV3/GRU/ré
 .\scripts\run_validation.ps1 -Epochs 5 -IncludeSealedTest
 ```
 
-Le script demande les mots de passe au moment des évaluations. Le CSV et les métriques du lot de 100 pages sont écrits sous `outputs/evaluation-fields/`; les résultats du test principal sont ajoutés sous `outputs/evaluation-main/` après son ouverture autorisée. Ces sorties sont ignorées par Git par défaut; le rapport final doit reprendre les valeurs mesurées après inspection.
+Le script demande les mots de passe au moment des évaluations. Le CSV et les métriques du lot de 100 pages sont écrits sous `outputs/evaluation-fields/`; les résultats du test principal sont ajoutés sous `outputs/evaluation-main/` après son ouverture autorisée. Ces sorties sont ignorées par Git par défaut; les résultats mesurés du sprint v0.1 sont publiés dans `results/sprint-v0.1/` et le PDF dans `output/pdf/`.
