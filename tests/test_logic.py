@@ -1,10 +1,11 @@
 from __future__ import annotations
 
+import pytest
+
 from archivage.evaluate import box_iou, evaluate
 from archivage.fields import extract_fields, normalize_text
 from archivage.pipeline import fuse_scores
 from archivage.synthetic import _assign_splits
-import pytest
 
 
 def test_equal_weight_fusion_and_single_model_fallback() -> None:
