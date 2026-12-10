@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "annotations.schema.json",
+  "title": "annotations.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "doc_id",
+      "boxes",
+      "transcription",
+      "fields"
+    ],
+    "properties": {
+      "doc_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "boxes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "label",
+            "bbox"
+          ],
+          "properties": {
+            "label": {
+              "enum": [
+                "titre",
+                "auteurs",
+                "encadrants",
+                "annee"
+              ]
+            },
+            "bbox": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        }
+      },
+      "transcription": {
+        "type": "string"
+      },
+      "fields": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "titre",
+          "auteurs",
+          "encadrants",
+          "annee"
+        ],
+        "properties": {
+          "titre": {
+            "type": "string"
+          },
+          "auteurs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "encadrants": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "annee": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 1900,
+            "maximum": 2100
+          }
+        }
+      }
+    }
+  }
+}

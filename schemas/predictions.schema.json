@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "predictions.schema.json",
+  "title": "predictions.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "doc_id",
+      "score_cnn",
+      "score_texte",
+      "score_memoire",
+      "boxes",
+      "mode",
+      "localization_mode"
+    ],
+    "properties": {
+      "doc_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "score_cnn": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "score_texte": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 1
+      },
+      "boxes": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "label",
+            "bbox",
+            "score"
+          ],
+          "properties": {
+            "label": {
+              "enum": [
+                "titre",
+                "auteurs",
+                "encadrants",
+                "annee"
+              ]
+            },
+            "bbox": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "score": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        }
+      },
+      "mode": {
+        "enum": [
+          "fused",
+          "image_only",
+          "text_only",
+          "heuristic"
+        ]
+      },
+      "score_memoire": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "localization_mode": {
+        "enum": [
+          "yolo",
+          "regression",
+          "fixed",
+          "not_applicable"
+        ]
+      }
+    }
+  }
+}

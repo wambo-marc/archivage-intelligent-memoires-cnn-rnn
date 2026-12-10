@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "documents.schema.json",
+  "title": "documents.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "doc_id",
+      "path",
+      "split",
+      "type_reel",
+      "source_type"
+    ],
+    "properties": {
+      "doc_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "path": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^(?![/\\\\])(?!(?:[A-Za-z]:))(?!(?:.*(?:^|[/\\\\])\\.\\.(?:[/\\\\]|$))).+$"
+      },
+      "split": {
+        "enum": [
+          "train",
+          "validation",
+          "test"
+        ]
+      },
+      "type_reel": {
+        "enum": [
+          "memoire",
+          "autre"
+        ]
+      },
+      "source_type": {
+        "enum": [
+          "archive_autorisee",
+          "public",
+          "synthetic"
+        ]
+      }
+    }
+  }
+}

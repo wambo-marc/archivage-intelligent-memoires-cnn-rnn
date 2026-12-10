@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "extraction.schema.json",
+  "title": "extraction.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "doc_id",
+      "titre",
+      "auteurs",
+      "encadrants",
+      "annee",
+      "confiance"
+    ],
+    "properties": {
+      "doc_id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "titre": {
+        "type": "string"
+      },
+      "auteurs": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "encadrants": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "annee": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1900,
+        "maximum": 2100
+      },
+      "confiance": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    }
+  }
+}

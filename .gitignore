@@ -1,0 +1,23 @@
+# Données et informations pouvant identifier une personne
+data/raw/
+data/private/
+data/sealed/
+data/processed/
+
+# Modèles et artefacts volumineux
+*.pth
+*.onnx
+*.zip
+
+# Environnements et cache
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+
+data/synthetic/sealed/
+data/field_eval/sealed/
+models/cache/
+outputs/run/
+outputs/evaluation*/
