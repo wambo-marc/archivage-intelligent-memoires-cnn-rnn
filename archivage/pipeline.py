@@ -266,7 +266,7 @@ def process_folder(
             boxes, localization_mode = _boxes_for_image(image, models, device)
         else:
             boxes, localization_mode = [], "not_applicable"
-        zone_text: dict[str, str] =
+        zone_text: dict[str, str] = {}
         for box in boxes:
             try:
                 zone_text[box["label"]] = image_to_text(_crop(image, box["bbox"]))
