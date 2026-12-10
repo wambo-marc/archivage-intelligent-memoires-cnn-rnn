@@ -43,6 +43,17 @@ def paragraph(text: str, style: ParagraphStyle) -> Paragraph:
     return Paragraph(html.escape(text).replace("\n", "<br/>"), style)
 
 
+def link_paragraph(label: str, url: str, style: ParagraphStyle) -> Paragraph:
+    if not url:
+        return paragraph(label, style)
+    safe_url = html.escape(url, quote=True)
+    safe_label = html.escape(label)
+    return Paragraph(
+        f'<link href="{safe_url}" color="#087E8B">{safe_label}</link>',
+        style,
+    )
+
+
 def build_report(root: Path, output: Path) -> int:
     result_root = root / "results" / "sprint-v0.1"
     metadata = read_json(result_root / "run_metadata.json")
@@ -327,7 +338,7 @@ def build_report(root: Path, output: Path) -> int:
             p(f"{environment['platform']}; Python {environment['python']}; PyTorch {environment['torch']}", table_text),
         ],
         [p("OCR", table_text), p(environment["tesseract"], table_text)],
-        [p("Exécution hébergée", table_text), p(f'<link href="{html.escape(run_url)}" color="#087E8B">Consulter le workflow GitHub Actions</link>', table_text)],
+        [p("Exécution hébergée", table_text), link_paragraph("Consulter le workflow GitHub Actions", run_url, table_text)],
         [
             p("Rapport de mesures", table_text),
             p("results/sprint-v0.1/run_metadata.json et field-evaluation/metrics.json", table_text),
