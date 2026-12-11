@@ -1,5 +1,4 @@
 name: Hosted sprint validation
-
 on:
   push:
     branches: [main]
@@ -11,19 +10,8 @@ on:
       - "scripts/hosted_validation.py"
       - "scripts/build_report.py"
   workflow_dispatch:
-    inputs:
-      epochs:
-        description: Training epochs for both classifiers
-        required: false
-        default: "5"
-      zone_epochs:
-        description: Training epochs for the field-box regressor
-        required: false
-        default: "100"
-
 permissions:
-  contents: write
-
+  contents: read
 jobs:
   train-evaluate-report:
     runs-on: ubuntu-latest
@@ -49,10 +37,46 @@ jobs:
           python -m ruff check archivage tests scripts
           python -m pytest
       - name: Train models and evaluate an independent 100-page set
-        env:
-          EPOCHS: ${{ github.event.inputs.epochs || '5' }}
-          ZONE_EPOCHS: ${{ github.event.inputs.zone_epochs || '100' }}
-        run: python -m scripts.hosted_validation --epochs "$EPOCHS" --zone-epochs "$ZONE_EPOCHS"
+        run: python -m scripts.hosted_validation --epochs 5 --zone-epochs 100
+      - name: Run end-to-end demo on 10 public synthetic pages
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil
+
+          source = Path("data/synthetic/images")
+          selected = sorted(source.glob("SYN_M_*.jpg"))[:5] + sorted(source.glob("SYN_A_*.jpg"))[:5]
+          if len(selected) != 10:
+              raise SystemExit(f"Expected 5 public memory and 5 public non-memory pages; found {len(selected)}")
+          demo_input = Path("outputs/demo-j4/input")
+          demo_input.mkdir(parents=True, exist_ok=True)
+          for image in selected:
+              shutil.copy2(image, demo_input / image.name)
+          print(f"Prepared {len(selected)} public synthetic pages: 5 memory, 5 non-memory")
+          PY
+          python -m archivage run --input outputs/demo-j4/input --output outputs/demo-j4/output --models models --source-type synthetic --verbose
+          python - <<'PY'
+          import csv
+          import json
+          from pathlib import Path
+
+          output = Path("outputs/demo-j4/output")
+          with (output / "catalogue.csv").open(encoding="utf-8-sig", newline="") as stream:
+              rows = list(csv.DictReader(stream))
+          expected_columns = ["doc_id", "type_predit", "titre", "auteurs", "encadrants", "annee", "confiance", "source_type"]
+          if len(rows) != 10 or list(rows[0]) != expected_columns:
+              raise SystemExit("The demo catalogue must contain 10 rows and the expected columns")
+          predictions = json.loads((output / "predictions.json").read_text(encoding="utf-8"))
+          extractions = json.loads((output / "extraction.json").read_text(encoding="utf-8"))
+          errors = json.loads((output / "errors.json").read_text(encoding="utf-8"))
+          if len(predictions) != 10 or len(extractions) != 10 or errors:
+              raise SystemExit(f"Unexpected output counts: predictions={len(predictions)}, extractions={len(extractions)}, errors={len(errors)}")
+          if any(row["source_type"] != "synthetic" for row in rows):
+              raise SystemExit("The demo catalogue must identify every row as synthetic")
+          summary = Path("outputs/demo-j4/demo_summary.json")
+          summary.write_text(json.dumps({"input_pages": 10, "catalogue_rows": len(rows), "errors": len(errors), "classification_modes": sorted({row["mode"] for row in predictions}), "localization_modes": sorted({row["localization_mode"] for row in predictions}), "test_archive_opened": False}, indent=2), encoding="utf-8")
+          print(summary.read_text(encoding="utf-8"))
+          PY
       - name: Build and validate the sprint report
         run: python scripts/build_report.py
       - name: Render PDF pages for visual review
@@ -66,7 +90,6 @@ jobs:
           import json
           import os
           from pathlib import Path
-
           metadata = json.loads(Path("results/sprint-v0.1/run_metadata.json").read_text(encoding="utf-8"))
           metrics = metadata["field_evaluation"]["metrics"]
           summary = Path(os.environ["GITHUB_STEP_SUMMARY"])
@@ -83,8 +106,17 @@ jobs:
               "- Main sealed test: not opened.\n",
               encoding="utf-8",
           )
+          demo = json.loads(Path("outputs/demo-j4/demo_summary.json").read_text(encoding="utf-8"))
+          with summary.open("a", encoding="utf-8") as stream:
+              stream.write("\n# J4 end-to-end demo\n\n")
+              stream.write(f"- Public synthetic input pages: {demo['input_pages']}\n")
+              stream.write(f"- Catalogue rows: {demo['catalogue_rows']}\n")
+              stream.write(f"- Pipeline errors: {demo['errors']}\n")
+              stream.write(f"- Classification modes: {demo['classification_modes']}\n")
+              stream.write(f"- Localization modes: {demo['localization_modes']}\n")
+              stream.write("- Main sealed test: not opened.\n")
           PY
-      - name: Upload report, rendered pages, metrics, CSV and model artifacts
+      - name: Upload report, rendered pages, metrics, demo outputs and model artifacts
         uses: actions/upload-artifact@v4
         with:
           name: sprint-v0.1-measured-deliverables
@@ -96,11 +128,4 @@ jobs:
             results/sprint-v0.1/**
             output/pdf/rapport-sprint-v0.1.pdf
             tmp/pdfs/rapport-*.png
-      - name: Commit measured deliverables and trained weights
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add models/*.pt models/text_vocab.json models/training_metrics.json results/sprint-v0.1/ output/pdf/rapport-sprint-v0.1.pdf
-          git diff --cached --quiet && { echo "No measured deliverables changed"; exit 1; }
-          git commit -m "results: add measured sprint v0.1 evaluation and report"
-          git push origin HEAD:main
+            outputs/demo-j4/**
