@@ -16,9 +16,19 @@ Projet du **Groupe 12 — Traitement d’images — participant unique**. Dépô
 - [x] Documentation corrigée dans la [PR #2](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/pull/2); CI réussie et changements fusionnés sur main.
 - [x] Jalons GitHub créés : [v0.5 — 16 décembre](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/milestone/1) et [v1.0 — 20 décembre](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/milestone/2).
 
+## Démonstration de bout en bout — J4, 11 décembre 2026
+
+- [x] Guide de démonstration de 10 minutes préparé dans [demo-j4-pipeline.md](demo-j4-pipeline.md); il utilise cinq pages publiques synthétiques de chaque classe.
+- [x] Le workflow hébergé [#6](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/actions/runs/48742875593) a réussi en 7 min 39 s sur le commit 04e0e619cc092fb0d6d1db6773f221af45687bda; Ruff et 27 tests pytest passent.
+- [x] Démonstration : 10 pages publiques traitées, 10 lignes dans catalogue.csv, 0 erreur; classification fusionnée CNN/GRU et localisation par régression ou not_applicable selon la classe.
+- [x] Le test principal scellé n’a pas été ouvert. Le PDF généré pendant le run fait deux pages.
+- [x] Évaluation indépendante de 100 couvertures pendant ce run : 377/400 champs exacts (94,25 %), 78/100 pages avec quatre champs exacts, mAP@0,5 = 0,912476; la localisation utilise la régression sur les 100 couvertures. Cette mesure est propre au run #6.
+- [x] L’artefact du run contient le rapport, ses aperçus, les sorties de démonstration, les métriques et les poids : [télécharger l’artefact](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/actions/runs/48742875593/artifacts/16499513086), 10,4 Mo, SHA-256 e92879a945718714db11e27afe641c6630d9eacaca3cb67b07766f826f8fa9fb.
+- [ ] Obtenir l’approbation requise d’une autre personne ayant accès en écriture, puis fusionner la [PR #3](https://github.com/wambo-marc/archivage-intelligent-memoires-cnn-rnn/pull/3); les changements J4 sont encore sur la branche de la PR.
+
 ## À terminer pour v1.0
 
-- [ ] Relire visuellement le PDF actualisé du workflow #5; la confirmation précédente portait sur la version initiale.
+- [ ] Relire visuellement le PDF actualisé avant la remise; le run #6 a confirmé sa génération et ses deux pages, mais l’aperçu n’a pas encore été relu humainement.
 - [ ] Garder le test principal fermé jusqu’au 18 décembre 2026.
 - [ ] À partir du 18 décembre, suivre les consignes du cours pour ouvrir et mesurer les 30 pages du test principal; rapporter ces résultats séparément du lot indépendant de 100 couvertures.
 - [ ] Vérifier les poids, le CSV, les métriques, le rapport et les tests sur le commit final.
