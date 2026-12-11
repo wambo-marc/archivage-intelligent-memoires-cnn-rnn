@@ -8,15 +8,19 @@ Montrer qu’un dossier de pages synthétiques traverse le pipeline et produit u
 
 À la racine du dépôt, vérifier que Python 3.12, les dépendances de requirements.txt et Tesseract (langues fra et eng) sont installés. Vérifier que les poids attendus sont présents dans models/.
 
-Préparer un petit dossier de dix pages publiques avec PowerShell :
+Préparer dix pages publiques, cinq mémoires et cinq pages hors classe :
 
 ~~~powershell
 $demoInput = "outputs/demo-j4/input"
 $demoOutput = "outputs/demo-j4/output"
 New-Item -ItemType Directory -Force -Path $demoInput | Out-Null
-Get-ChildItem "data/synthetic/images" -Filter "SYN_*.jpg" |
-    Select-Object -First 10 |
-    Copy-Item -Destination $demoInput
+$memoryPages = @(Get-ChildItem "data/synthetic/images" -Filter "SYN_M_*.jpg" | Sort-Object Name | Select-Object -First 5)
+$otherPages = @(Get-ChildItem "data/synthetic/images" -Filter "SYN_A_*.jpg" | Sort-Object Name | Select-Object -First 5)
+$demoPages = @($memoryPages) + @($otherPages)
+if ($demoPages.Count -ne 10) {
+    throw "Le jeu de démonstration doit contenir cinq pages de chaque classe."
+}
+$demoPages | Copy-Item -Destination $demoInput
 if ((Get-ChildItem $demoInput -Filter "*.jpg").Count -ne 10) {
     throw "Le dossier de démonstration doit contenir exactement 10 pages."
 }
